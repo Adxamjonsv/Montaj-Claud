@@ -1,13 +1,30 @@
 ---
 name: montaj-srt
-description: Use when the user gives an .srt subtitle file and wants a motion-graphics edit, a scene plan, or After Effects (.jsx) / Blender (.py) scripts built from it. Triggers - "srt bo'yicha montaj", "srt dan sahna rejasi", "subtitrga animatsiya qil", "AE skript yoz", "Blender skript yoz".
+description: Use when the user gives an .srt subtitle file and wants a motion-graphics edit, a scene plan, or scenes built from it live in After Effects or Blender over MCP. Triggers - "srt bo'yicha montaj", "srt dan sahna rejasi", "subtitrga animatsiya qil", "AE'da yig'", "Blender'da sahna qil".
 ---
 
 # SRT bo'yicha montaj (After Effects + Blender)
 
-SRT vaqti, ma'nosi va ritmi sahnani belgilaydi; skript faqat shu kompyuterda bor vositalar bilan yoziladi.
+SRT vaqti, ma'nosi va ritmi sahnani belgilaydi. Montaj ochiq turgan After Effects va Blender ichida, MCP orqali,
+faqat shu kompyuterda bor vositalar bilan yig'iladi.
 
-Tartib: **SRT tahlili → vositalar → uslub miksi → sahna rejasi → skriptlar → tekshiruv.**
+Tartib: **ulanish → SRT tahlili → vositalar → uslub miksi → sahna rejasi → TASDIQ → MCP orqali yig'ish → tekshiruv.**
+
+## 0. Faqat MCP
+
+| Dastur | Asbob | Ulanish tekshiruvi |
+|---|---|---|
+| After Effects | `adobe-aftereffects` → `execute_extend_script` | `return app.version;` |
+| Blender | `Blender` → `execute_blender_code` | `result = {"v": bpy.app.version_string}` |
+
+- `.jsx` yoki `.py` fayl **yaratilmaydi**: kod to'g'ridan-to'g'ri MCP chaqiruvida yuboriladi. Foydalanuvchidan skript ishga
+  tushirish so'ralmaydi.
+- Tasdiqdan oldin faqat o'qiydigan so'rovlar yuboriladi. Reja tasdiqlangach, undagi hamma amal qayta so'ramasdan bajariladi.
+- Reja yozishdan oldin kerakli dasturlarning ulanishini tekshir (Blender faqat 3D sahna bo'lsa). Yig'ish oldidan takrorla.
+- Ulanish yo'q bo'lsa, rejani ko'rsat, lekin yig'ishni boshlama va fayl yozishga o'tma. Nimani yoqish kerakligini ayt:
+  - AE: dastur ochiq, `node proxy.js` (`adb-proxy-socket`) ishlayapti, **AfterEffects MCP Agent** paneli **Connected**.
+  - Blender: dastur ochiq, MCP addoni yoqilgan va serveri ishga tushirilgan (`localhost:9876`).
+- Chaqiruv timeout bersa, u baribir bajarilgan bo'lishi mumkin: qaytarishdan oldin kompozitsiya yoki sahna holatini o'qi.
 
 ## 1. SRT → sahna rejasi
 
@@ -31,15 +48,18 @@ Ritm harakat tezligini, ma'no esa vizual g'oyani belgilaydi. Ikkisi zid kelsa (t
 Ma'nosiga qarab vizual g'oya tanla: raqam → sanoq/diagramma; qarama-qarshilik → ikkiga bo'lish; sanash → ketma-ket
 elementlar; savol → pauza va bo'shliq; xulosa/CTA → eng katta urg'u. Bir vaqtda bitta g'oya.
 
-Natija — har bir SRT qatori kirgan jadval. Skript yozishdan oldin foydalanuvchiga ko'rsatib, tasdiq ol
+Natija — har bir SRT qatori kirgan jadval. Uni foydalanuvchiga ko'rsat va **tasdig'ini kut**
 (rejasiz qilishni aytgan yoki oldindan rozilik bergan bo'lsa, to'xtamay davom et):
 
-| SRT № | Vaqt | Matn | Ma'no / kayfiyat | Ritm | Sahna va harakat | AE / Blender | Vosita | Uslub manbai |
-|---|---|---|---|---|---|---|---|---|
+| SRT № | Vaqt | Matn | Ma'no / kayfiyat | Ritm | Sahna va harakat | AE / Blender | Vosita | Saund | Uslub manbai |
+|---|---|---|---|---|---|---|---|---|---|
 
 Matnni SRT'dan aynan ko'chir. To'liq matn ekranda ko'rinadi, uslub pasporti talab qilsa ham
 SRT'da yo'q matn qo'shilmaydi. Imlo xatosini ko'rsang, o'zing tuzatma, jadval ostida ayt.
 Blender faqat haqiqiy 3D kerak bo'lgan sahnaga; qolgani AE'da.
+
+Jadval ostida yoz: kompozitsiya nomi, o'lchami va FPS, fon musiqasi, Blender sahnalari qaysi papkaga render qilinishi.
+Tasdiq shularni ham qamrab oladi. Rejada yo'q narsa (loyihani saqlash, yakuniy eksport, mavjud qatlamni o'chirish) alohida so'raladi.
 
 ## 2. Mavjud vositalarni tekshirish
 
@@ -52,20 +72,17 @@ Blender faqat haqiqiy 3D kerak bo'lgan sahnaga; qolgani AE'da.
 | Umumiy plaginlar | `C:/Program Files/Adobe/Common/Plug-ins/7.0/MediaCore` | `/Library/Application Support/Adobe/Common/Plug-ins/7.0/MediaCore` |
 | Blender addonlari | `%APPDATA%/Blender Foundation/Blender/<versiya>/{scripts/addons,extensions}` | `~/Library/Application Support/Blender/<versiya>/{scripts/addons,extensions}` |
 
-Blender'da yoqilgan addonlar ro'yxati:
-`blender -b --python-expr "import bpy; print(sorted(bpy.context.preferences.addons.keys()))"`
-
-`blender` PATH'da bo'lmasa, to'liq yo'lni ishlat: `C:/Program Files/Blender Foundation/Blender */blender.exe`.
+Blender'da yoqilgan addonlar: `result = {"addons": sorted(bpy.context.preferences.addons.keys())}`.
 
 **Shriftlar:** uslubdagi shrift o'rnatilganini tekshir (Windows: `C:/Windows/Fonts` va
 `%LOCALAPPDATA%/Microsoft/Windows/Fonts`; macOS: `/Library/Fonts`, `~/Library/Fonts`). Yo'q bo'lsa, o'rnatilganlardan eng
 yaqinini tanla va foydalanuvchiga ayt. AE'da shriftning PostScript nomi yoziladi.
 
 Papkadagi fayl nomi effektning `matchName`'i emas. Uchinchi tomon effektining nomini `app.effects` ro'yxatidan
-(`displayName`, `matchName`) ol. AE'ga ulanib bo'lmasa, skriptning o'zi nomni `findEffect` bilan qidirsin.
+(`displayName`, `matchName`) MCP orqali ol.
 AE'ning o'z effektlari uchun `matchName` ni bevosita yoz (`ADBE Gaussian Blur 2`).
 
-Skriptda faqat topilgan vositalar ishlatiladi. Kerakli plagin yo'q bo'lsa, o'rnatilgan effekt bilan qil
+Faqat topilgan vositalar ishlatiladi. Kerakli plagin yo'q bo'lsa, o'rnatilgan effekt bilan qil
 (masalan, Deep Glow yo'q → `ADBE Glo2`) va buni foydalanuvchiga ayt. Litsenziya yoki ishga tushishni papka isbotlamaydi.
 
 ## 3. Uslub miksi
@@ -96,9 +113,10 @@ sanoq, ticker), Hold esa keskin almashishda.
 | Kamera, sekin siljish | 60 / 60 |
 | Oddiy Easy Ease | 33.33 / 33.33 |
 
-### After Effects (`.jsx`)
+### After Effects (`execute_extend_script`)
 
-ExtendScript ES3: `var` va oddiy `function`; `let`, `const`, `=>`, template string yo'q. Faylni UTF-8 saqla.
+ExtendScript ES3: `var` va oddiy `function`; `let`, `const`, `=>`, template string yo'q. Natija `return` bilan qaytadi.
+Chaqiruvlar orasida funksiyalar saqlanmaydi: keraklisini har chaqiruv boshiga qo'sh.
 `keyframeVelocity` alohida funksiya emas: Keyframe Velocity qiymatlari `KeyframeEase(speed, influence)` orqali beriladi.
 
 ```jsx
@@ -122,7 +140,7 @@ function easeSegment(prop, key, outInf, inInf) {
     prop.setInterpolationTypeAtKey(key + 1, B, outType);
 }
 
-// O'rnatilgan effektni ko'rinadigan nomi bo'yicha topadi; yo'q bo'lsa null
+// O'rnatilgan effektni ko'rinadigan nomi bo'yicha topadi; yo'q bo'lsa null. Natijani tekshirib ol
 function findEffect(namePart) {
     for (var i = 0; i < app.effects.length; i++) {
         if (app.effects[i].displayName.toLowerCase().indexOf(namePart.toLowerCase()) !== -1)
@@ -133,12 +151,13 @@ function findEffect(namePart) {
 ```
 
 Barcha kalitlarni qo'yib bo'lgach `easeSegment` chaqir: yangi kalit indekslarni suradi.
-Skriptni `app.beginUndoGroup()` / `app.endUndoGroup()` ichiga ol. Yangi kompozitsiya yarat, mavjudini o'zgartirma.
-SRT vaqtlarini massivda bir joyda saqla, `inPoint` / `outPoint` shundan hisoblansin (o'tish uchun pauzaga cho'ziladi).
+Har chaqiruv bitta mantiqiy qadam, o'z `app.beginUndoGroup()` / `app.endUndoGroup()` juftligi bilan. Yangi kompozitsiya yarat,
+mavjudini o'zgartirma. Kompozitsiya va qatlamlarga aniq nom ber (`S01_matn`, `SFX_whoosh`), keyingi chaqiruvda shu nom bilan top.
+SRT vaqtlari rejadan olinadi, `inPoint` / `outPoint` shundan hisoblansin (o'tish uchun pauzaga cho'ziladi).
 Shape guruhiga yangi element qo'shilsa, oldin olingan havolalar eskiradi: ularni nomi bo'yicha qayta ol.
 Shape gradient ranglarini skript o'rnata olmaydi: `ADBE Ramp` effektini ishlat.
 
-### Blender (`.py`)
+### Blender (`execute_blender_code`)
 
 Blender 5.x da `action.fcurves` yo'q, egri chiziqlar channelbag ichida. Quyidagi funksiya ikkala API bilan ishlaydi:
 
@@ -171,18 +190,57 @@ Foydalanuvchining ochiq `.blend` faylidagi obyektlarni o'chirma, yangi sahna yar
 Uslubning HEX ranglari o'zgarmasligi uchun `scene.view_settings.view_transform = "Standard"` qo'y.
 EEVEE nomi versiyaga bog'liq (`BLENDER_EEVEE` yoki `BLENDER_EEVEE_NEXT`): mavjudini tanla.
 
-**Blender → AE:** shaffof fonda (`film_transparent`) PNG ketma-ketligi: `render/sahna<N>/sahna<N>_####.png`, yo'l skriptga nisbatan.
-`.py` to'liq renderni faqat `-- --render` bilan boshlaydi. `.jsx` shu papkani o'qiydi; fayllar hali yo'q bo'lsa,
-vaqtincha belgi (placeholder) qo'yib, ogohlantiradi.
+## 5. MCP orqali yig'ish tartibi
 
-## 5. Topshirishdan oldin tekshiruv
+Har qadamdan keyin natijani o'qib tekshir, keyin davom et:
 
-- [ ] Har bir SRT qatori jadvalda va skriptda bor, vaqtlari mos
+1. **AE:** yangi kompozitsiya (o'lcham, FPS, davomiylik rejadan).
+2. **Blender** (3D sahna bo'lsa): yangi sahna, obyektlar, material, yorug'lik, kamera harakati, egri chiziqlar. 3–5 kadrni kichik
+   o'lchamda render qilib ko'r, keyin rejadagi papkaga shaffof (`film_transparent`) PNG ketma-ketlik chiqar:
+   `sahna<N>/sahna<N>_####.png`. Timeout bo'lmasligi uchun kadrlarni bo'lib-bo'lib render qil.
+3. **AE:** PNG ketma-ketlikni import qilib (`ImportOptions.sequence = true`, `mainSource.conformFrameRate = fps`) joyiga qo'y.
+4. **AE:** har sahna uchun matn va qatlamlar, effekt/plaginlar, kalit kadrlar, so'ng `easeSegment`.
+5. **AE:** kamera harakati: kamera qatlami yoki null rig, qatlamlar `threeDLayer = true`.
+6. **AE:** saundlar.
+
+### Saundlar
+
+Faqat lokal kutubxonadan: `~/VideoMontaj/assets/ovoz/royxat.json` (effektlar, `qachon` maydoni qaysi harakatga mosligini aytadi) va
+`~/VideoMontaj/assets/musiqa/royxat.json` (fon musiqasi). Boshqa joy `local_machine.md` da yozilgan bo'lsa, o'shani ol.
+Mos saund topilmasa, ayt; internetdan yuklama.
+
+- Har asosiy kirish, o'tish va urg'uga bitta effekt. Zarbasi harakatning eng tez nuqtasiga tushsin.
+- Bir saundni ketma-ket ikki marta ishlatma; `zarba` kabi kuchlilari videoda 1–2 marta.
+- Boshlang'ich balandlik: effektlar −14…−8 dB, fon musiqasi taxminan −26 dB, oxirgi 1.2 soniyada so'nadi.
+
+```jsx
+// path: to'liq yo'l, "/" bilan. db: balandlik. Qayta chaqirilsa, fayl ikkinchi marta import qilinmaydi
+function addSound(comp, path, atTime, db, layerName) {
+    var file = new File(path), item = null, i, it;
+    if (!file.exists) throw new Error("Saund topilmadi: " + path);
+    for (i = 1; i <= app.project.numItems; i++) {
+        it = app.project.item(i);
+        if (it instanceof FootageItem && it.file && it.file.fsName === file.fsName) { item = it; break; }
+    }
+    if (!item) item = app.project.importFile(new ImportOptions(file));
+    var layer = comp.layers.add(item);
+    layer.name = layerName;
+    layer.startTime = atTime;
+    layer.property("ADBE Audio Group").property("ADBE Audio Levels").setValue([db, db]);
+    return layer;
+}
+```
+
+## 6. Topshirishdan oldin tekshiruv
+
+- [ ] Har bir SRT qatori jadvalda va kompozitsiyada bor, vaqtlari mos (qatlamlarni MCP orqali qayta o'qib solishtir)
 - [ ] Har bir plagin/addon 2-bo'limda topilgan ro'yxatda bor
 - [ ] Ketma-ket sahnalar takrorlanmagan, uslub manbasi yozilgan
 - [ ] Har bir harakat segmentiga egri chiziq berilgan; Linear/Hold faqat 4-bo'limda ruxsat etilgan joyda
-- [ ] `.py` fonda sinalgan: `blender -b --python-exit-code 1 --python skript.py`; 3–5 kadr kichik
-      o'lchamda render qilinib, ko'zdan kechirilgan
-- [ ] `.jsx` AE'da ishga tushirilgan; imkon bo'lmasa, «AE'da sinalmagan» deb ochiq ayt
+- [ ] Har sahna o'rtasidan kadr ko'rilgan: AE'da `comp.saveFrameToPng(vaqt, new File(yo'l))` vaqtinchalik papkaga, Blender'da kichik
+      render. Kesilgan matn, bo'sh joy, ustma-ust tushish yo'q
+- [ ] Saundlar vaqti va balandligi rejadagidek
+- [ ] `.jsx` / `.py` fayl yaratilmagan
 
-SRT yonidagi `<srt nomi>_montaj/` papkasiga topshiriladi: `reja.md`, `montaj.jsx`, kerak bo'lsa `sahna<N>.py`, ishlatilgan vositalar va almashtirilganlari ro'yxati.
+Yakunda foydalanuvchiga ayt: qaysi kompozitsiya va sahnalar yaratildi, qaysi vosita va saundlar ishlatildi, nima almashtirildi,
+nima tekshirilmay qoldi. Loyihani saqlash va yakuniy renderni o'zing boshlama, so'ra.
