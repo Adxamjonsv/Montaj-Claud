@@ -53,4 +53,6 @@ xavfsiz zonadan chiqqan, ikki matn ustma-ust, shrift 9:16 telefonda kichik, fon 
 ## Chegaralar (taxminiy, egasi aytsa o'zgartiriladi)
 - Xavfsiz zona 1080x1920 da: tepa 220 px, past 380 px, yonlar 60 px (Reels/TikTok interfeysi). `--zona` bilan o'zgaradi.
 - Eng kichik shrift: 1080 kenglikda 42 px. Kontrast: WCAG nisbati ≥ 3 (katta matn).
-- Yuz topilmasa — bu «yuz yo'q» emas: kichik yoki burilgan yuzni MediaPipe o'tkazib yuborishi mumkin; kadrni ko'r.
+- Bosh hududi ikki manbadan: yuz detektori va tana modelining yuz nuqtalari. Ko'krak chizig'i yelka–bel orasining
+  30% pastida (bel ko'rinmasa yelka kengligidan). Boshpana manbasida 26/26 kadrda topildi (2026-12-19).
+- Hech narsa topilmasa — bu «odam yo'q» emas (orqasi o'girilgan, kesilgan, xira): kadrni ko'z bilan tekshir.
