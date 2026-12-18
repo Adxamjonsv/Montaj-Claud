@@ -1,0 +1,22 @@
+{
+  "izoh": "Egasining afzalliklari mashina o'qiydigan shaklda. Matnli asl manba: QOIDALAR.md va AFZALLIKLAR.md (ular ustun). holat: tasdiqlangan = egasi aytgan yoki qoida; kuzatuv = bir loyihadan ko'rilgan, hali qoida emas. reja.py birlashtir bu fayl bilan refrenslarni tekshiradi: refrens bu yerdagi tasdiqlangan qoidani bekor qila olmaydi.",
+  "yangilandi": "2026-12-19",
+  "taqiqlar": [
+    {"teg": "yuzdagi_matn", "tavsif": "Matn yuzda yoki ko'krakdan yuqorida turmaydi", "holat": "tasdiqlangan", "manba": "QOIDALAR.md; feedback 2026-12-17"},
+    {"teg": "3d_uy_oxirida", "tavsif": "Video oxirida 3D uycha kerak emas", "holat": "tasdiqlangan", "manba": "AFZALLIKLAR.md Yoqmadi; feedback 2026-12-17"},
+    {"teg": "qoshimcha_matn", "tavsif": "SRT da yo'q matn ekranga qo'shilmaydi", "holat": "tasdiqlangan", "manba": "QOIDALAR.md"},
+    {"teg": "yuz_ozgartirish", "tavsif": "Odamning yuzi va tashqi ko'rinishi so'ralmasa o'zgartirilmaydi", "holat": "tasdiqlangan", "manba": "QOIDALAR.md"}
+  ],
+  "talablar": [
+    {"teg": "toliq_srt", "tavsif": "SRT matni to'liq ekranda", "holat": "tasdiqlangan", "manba": "QOIDALAR.md"},
+    {"teg": "matn_kokrakdan_past", "tavsif": "Matn ko'krakdan pastda (odam.py video → butun_video_matn_tasmasi)", "holat": "tasdiqlangan", "manba": "QOIDALAR.md"},
+    {"teg": "har_variant_yangi_goya", "tavsif": "Har yangi variant oldingilarini takrorlamaydi", "holat": "tasdiqlangan", "manba": "QOIDALAR.md"}
+  ],
+  "tipografiya": {"shriftlar": [], "eng_kichik_px_1080": 42, "holat": "kuzatuv", "izoh": "Shrift afzalligi hali aytilmagan; v5/v6 da Inter + Georgia Italic ishlatilgan, baho kutilmoqda"},
+  "ranglar": {"palitralar": [], "holat": "kuzatuv", "izoh": "Rang afzalligi hali aytilmagan"},
+  "tezlik": {"kirish_s": [0.25, 0.5], "otish_s": [0.3, 0.5], "holat": "kuzatuv", "manba": "v5/v6 refrens o'lchovlari; egasi bahosi kutilmoqda"},
+  "zichlik": {"grafika_ulush": 0.6, "holat": "kuzatuv", "izoh": "Har gapga grafika emas — egasining 2026-12-19 talabi; aniq ulush hali sozlanmagan"},
+  "uslub_tomoni": {"minimal_vs_boy": null, "2d_vs_3d": "2d_ustun", "holat": "kuzatuv", "manba": "3D uycha yoqmadi — 3D faqat ma'no talab qilsa"},
+  "yoqqan_texnikalar": [],
+  "yoqmagan_texnikalar": []
+}

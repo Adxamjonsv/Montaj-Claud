@@ -1,0 +1,173 @@
+{
+  "element": "yulduz",
+  "namunalar": 33,
+  "vaqt": [
+    7.4333,
+    8.5
+  ],
+  "harakatlar": [
+    {
+      "kanal": "burilish",
+      "boshlanish": 7.4333,
+      "tugash": 8.5,
+      "asosiy_harakat": [
+        7.4333,
+        8.5
+      ],
+      "davomiylik": 1.0667,
+      "qiymat_boshi": 0.0,
+      "qiymat_oxiri": -111.44,
+      "yonalish": "-",
+      "easing": "ease_out (tez boshlanib, yumshoq to'xtaydi)",
+      "ae_influence": {
+        "chiqish": 1,
+        "kirish": 76,
+        "moslik_xatosi": 0.026,
+        "linear_xatosi": 0.2316
+      },
+      "overshoot": false,
+      "overshoot_foiz": 0.0,
+      "bounce_soni": 0,
+      "anticipation": false,
+      "joyiga_tushish": 8.4,
+      "tezlik_max_birlik_s": 441.018,
+      "tezlik_max_birlik_kadr": 14.686,
+      "ae_kalitlar": [
+        {
+          "t": 7.4333,
+          "v": 0.0,
+          "chiqish_inf": 1
+        },
+        {
+          "t": 8.5,
+          "v": -111.44,
+          "kirish_inf": 76
+        }
+      ]
+    },
+    {
+      "kanal": "masshtab",
+      "boshlanish": 7.4333,
+      "tugash": 8.5,
+      "asosiy_harakat": [
+        7.4333,
+        8.5
+      ],
+      "davomiylik": 1.0667,
+      "qiymat_boshi": 100.0,
+      "qiymat_oxiri": 69.33,
+      "yonalish": "-",
+      "easing": "linear",
+      "ae_influence": {
+        "chiqish": 1,
+        "kirish": 1,
+        "moslik_xatosi": 0.1862,
+        "linear_xatosi": 0.1843
+      },
+      "overshoot": false,
+      "overshoot_foiz": 0.0,
+      "bounce_soni": 0,
+      "anticipation": false,
+      "joyiga_tushish": 8.4667,
+      "tezlik_max_birlik_s": 229.341,
+      "tezlik_max_birlik_kadr": 7.637,
+      "ae_kalitlar": [
+        {
+          "t": 7.4333,
+          "v": 100.0,
+          "chiqish_inf": 1
+        },
+        {
+          "t": 8.5,
+          "v": 69.33,
+          "kirish_inf": 1
+        }
+      ]
+    },
+    {
+      "kanal": "x",
+      "boshlanish": 7.4333,
+      "tugash": 8.5,
+      "asosiy_harakat": [
+        7.4333,
+        8.5
+      ],
+      "davomiylik": 1.0667,
+      "qiymat_boshi": 280.0,
+      "qiymat_oxiri": 171.92,
+      "yonalish": "-",
+      "easing": "ease_out (tez boshlanib, yumshoq to'xtaydi)",
+      "ae_influence": {
+        "chiqish": 1,
+        "kirish": 73,
+        "moslik_xatosi": 0.011,
+        "linear_xatosi": 0.2292
+      },
+      "overshoot": false,
+      "overshoot_foiz": 0.0,
+      "bounce_soni": 0,
+      "anticipation": false,
+      "joyiga_tushish": 8.3,
+      "tezlik_max_birlik_s": 341.317,
+      "tezlik_max_birlik_kadr": 11.366,
+      "ae_kalitlar": [
+        {
+          "t": 7.4333,
+          "v": 280.0,
+          "chiqish_inf": 1
+        },
+        {
+          "t": 8.5,
+          "v": 171.92,
+          "kirish_inf": 73
+        }
+      ],
+      "motion_blur": "ixtiyoriy"
+    },
+    {
+      "kanal": "y",
+      "boshlanish": 7.4333,
+      "tugash": 8.5,
+      "asosiy_harakat": [
+        8.3333,
+        8.5
+      ],
+      "davomiylik": 0.1667,
+      "qiymat_boshi": 645.0,
+      "qiymat_oxiri": 637.0,
+      "yonalish": "-",
+      "easing": "deyarli linear",
+      "ae_influence": {
+        "chiqish": 23,
+        "kirish": 1,
+        "moslik_xatosi": 0.0155,
+        "linear_xatosi": 0.0655
+      },
+      "overshoot": false,
+      "overshoot_foiz": 0.0,
+      "bounce_soni": 0,
+      "anticipation": true,
+      "joyiga_tushish": 8.4667,
+      "tezlik_max_birlik_s": 66.667,
+      "tezlik_max_birlik_kadr": 2.22,
+      "ae_kalitlar": [
+        {
+          "t": 7.4333,
+          "v": 645.0,
+          "chiqish_inf": 33
+        },
+        {
+          "t": 8.3333,
+          "v": 645.4,
+          "chiqish_inf": 23
+        },
+        {
+          "t": 8.5,
+          "v": 637.0,
+          "kirish_inf": 1
+        }
+      ],
+      "motion_blur": "shart emas"
+    }
+  ]
+}

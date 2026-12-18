@@ -1,0 +1,1176 @@
+{
+  "id": "Re51978bd",
+  "nom": "Motionsmate — nur chiziq, qorong'i iliq",
+  "tahlil_sanasi": "2026-12-19",
+  "fayl": {
+    "yollar": [
+      "C:\\Users\\qurbo\\Downloads\\Motionsmate_pindown.io_1797454214.mp4"
+    ],
+    "sha1": "e51978bdb6255036ef84667fd3a0acc295afd455",
+    "hajm": 1708669
+  },
+  "video": {
+    "davomiylik": 34.368,
+    "kenglik": 720,
+    "balandlik": 1280,
+    "fps": 30.0,
+    "ovoz": true
+  },
+  "avtomatik": {
+    "kesimlar": [
+      {
+        "vaqt": 1.667,
+        "kuch": 30.8
+      },
+      {
+        "vaqt": 1.7,
+        "kuch": 15.3
+      },
+      {
+        "vaqt": 4.967,
+        "kuch": 28.7
+      },
+      {
+        "vaqt": 7.367,
+        "kuch": 22.4
+      },
+      {
+        "vaqt": 14.467,
+        "kuch": 67.3
+      },
+      {
+        "vaqt": 22.367,
+        "kuch": 47.6
+      },
+      {
+        "vaqt": 22.4,
+        "kuch": 16.3
+      }
+    ],
+    "qotgan_oraliqlar": [
+      {
+        "boshi": 0.0,
+        "oxiri": 0.233
+      },
+      {
+        "boshi": 2.133,
+        "oxiri": 2.267
+      },
+      {
+        "boshi": 4.967,
+        "oxiri": 5.6
+      },
+      {
+        "boshi": 9.267,
+        "oxiri": 9.9
+      },
+      {
+        "boshi": 10.367,
+        "oxiri": 10.733
+      },
+      {
+        "boshi": 10.8,
+        "oxiri": 10.933
+      },
+      {
+        "boshi": 11.0,
+        "oxiri": 12.7
+      },
+      {
+        "boshi": 15.733,
+        "oxiri": 15.933
+      },
+      {
+        "boshi": 16.0,
+        "oxiri": 16.2
+      },
+      {
+        "boshi": 16.267,
+        "oxiri": 16.667
+      },
+      {
+        "boshi": 22.5,
+        "oxiri": 24.2
+      },
+      {
+        "boshi": 25.267,
+        "oxiri": 25.567
+      },
+      {
+        "boshi": 26.4,
+        "oxiri": 26.5
+      },
+      {
+        "boshi": 27.433,
+        "oxiri": 27.9
+      },
+      {
+        "boshi": 28.833,
+        "oxiri": 29.3
+      },
+      {
+        "boshi": 30.067,
+        "oxiri": null
+      }
+    ],
+    "qora": [
+      {
+        "boshi": 0.0,
+        "oxiri": 0.5
+      },
+      {
+        "boshi": 2.333333,
+        "oxiri": 2.4
+      },
+      {
+        "boshi": 9.266667,
+        "oxiri": 10.033333
+      },
+      {
+        "boshi": 10.266667,
+        "oxiri": 10.6
+      },
+      {
+        "boshi": 10.7,
+        "oxiri": 11.1
+      },
+      {
+        "boshi": 11.4,
+        "oxiri": 11.8
+      },
+      {
+        "boshi": 12.166667,
+        "oxiri": 12.466667
+      },
+      {
+        "boshi": 12.766667,
+        "oxiri": 13.166667
+      },
+      {
+        "boshi": 13.466667,
+        "oxiri": 14.066667
+      },
+      {
+        "boshi": 22.5,
+        "oxiri": 23.4
+      },
+      {
+        "boshi": 25.066667,
+        "oxiri": 25.566667
+      },
+      {
+        "boshi": 29.966667,
+        "oxiri": 30.333333
+      }
+    ],
+    "kadr_davomiyligi": {
+      "soni": 9,
+      "median": 2.4,
+      "ortacha": 3.82,
+      "min": 0.3,
+      "max": 12.0,
+      "keskin_kesimlar": 7,
+      "silliq_otishlar": 8,
+      "izoh": "kesim (scdet) + silliq o'tish nomzodlari (kadr farqi cho'qqisi); nomzodni kadrda tasdiqla"
+    },
+    "harakat": {
+      "ortacha": 2.21,
+      "p90": 3.67,
+      "tinch_ulush": 0.324,
+      "egri_025s": [
+        [
+          0.03,
+          0.31
+        ],
+        [
+          0.3,
+          2.2
+        ],
+        [
+          0.57,
+          4.8
+        ],
+        [
+          0.83,
+          7.13
+        ],
+        [
+          1.1,
+          13.67
+        ],
+        [
+          1.37,
+          25.73
+        ],
+        [
+          1.63,
+          26.48
+        ],
+        [
+          1.9,
+          2.2
+        ],
+        [
+          2.17,
+          1.23
+        ],
+        [
+          2.43,
+          3.93
+        ],
+        [
+          2.7,
+          3.36
+        ],
+        [
+          2.97,
+          1.44
+        ],
+        [
+          3.23,
+          0.8
+        ],
+        [
+          3.5,
+          1.14
+        ],
+        [
+          3.77,
+          5.81
+        ],
+        [
+          4.03,
+          6.11
+        ],
+        [
+          4.3,
+          2.47
+        ],
+        [
+          4.57,
+          2.73
+        ],
+        [
+          4.83,
+          14.45
+        ],
+        [
+          5.1,
+          0.19
+        ],
+        [
+          5.37,
+          0.29
+        ],
+        [
+          5.63,
+          0.54
+        ],
+        [
+          5.9,
+          0.58
+        ],
+        [
+          6.17,
+          0.45
+        ],
+        [
+          6.43,
+          1.35
+        ],
+        [
+          6.7,
+          1.58
+        ],
+        [
+          6.97,
+          0.94
+        ],
+        [
+          7.23,
+          9.76
+        ],
+        [
+          7.5,
+          0.85
+        ],
+        [
+          7.77,
+          0.71
+        ],
+        [
+          8.03,
+          0.57
+        ],
+        [
+          8.3,
+          0.7
+        ],
+        [
+          8.57,
+          1.05
+        ],
+        [
+          8.83,
+          1.63
+        ],
+        [
+          9.1,
+          4.64
+        ],
+        [
+          9.37,
+          0.17
+        ],
+        [
+          9.63,
+          0.25
+        ],
+        [
+          9.9,
+          0.62
+        ],
+        [
+          10.17,
+          0.44
+        ],
+        [
+          10.43,
+          0.22
+        ],
+        [
+          10.7,
+          0.28
+        ],
+        [
+          10.97,
+          0.25
+        ],
+        [
+          11.23,
+          0.15
+        ],
+        [
+          11.5,
+          0.21
+        ],
+        [
+          11.77,
+          0.16
+        ],
+        [
+          12.03,
+          0.17
+        ],
+        [
+          12.3,
+          0.16
+        ],
+        [
+          12.57,
+          0.39
+        ],
+        [
+          12.83,
+          1.03
+        ],
+        [
+          13.1,
+          2.38
+        ],
+        [
+          13.37,
+          3.09
+        ],
+        [
+          13.63,
+          0.96
+        ],
+        [
+          13.9,
+          0.59
+        ],
+        [
+          14.17,
+          0.96
+        ],
+        [
+          14.43,
+          30.73
+        ],
+        [
+          14.7,
+          0.88
+        ],
+        [
+          14.97,
+          0.41
+        ],
+        [
+          15.23,
+          0.24
+        ],
+        [
+          15.5,
+          0.27
+        ],
+        [
+          15.77,
+          0.27
+        ],
+        [
+          16.03,
+          0.24
+        ],
+        [
+          16.3,
+          0.24
+        ],
+        [
+          16.57,
+          0.99
+        ],
+        [
+          16.83,
+          1.21
+        ],
+        [
+          17.1,
+          1.08
+        ],
+        [
+          17.37,
+          3.2
+        ],
+        [
+          17.63,
+          2.61
+        ],
+        [
+          17.9,
+          1.64
+        ],
+        [
+          18.17,
+          1.12
+        ],
+        [
+          18.43,
+          2.39
+        ],
+        [
+          18.7,
+          0.97
+        ],
+        [
+          18.97,
+          0.52
+        ],
+        [
+          19.23,
+          0.81
+        ],
+        [
+          19.5,
+          1.92
+        ],
+        [
+          19.77,
+          3.28
+        ],
+        [
+          20.03,
+          5.31
+        ],
+        [
+          20.3,
+          2.52
+        ],
+        [
+          20.57,
+          1.82
+        ],
+        [
+          20.83,
+          1.26
+        ],
+        [
+          21.1,
+          0.6
+        ],
+        [
+          21.37,
+          0.8
+        ],
+        [
+          21.63,
+          1.01
+        ],
+        [
+          21.9,
+          1.08
+        ],
+        [
+          22.17,
+          25.08
+        ],
+        [
+          22.43,
+          6.56
+        ],
+        [
+          22.7,
+          0.16
+        ],
+        [
+          22.97,
+          0.28
+        ],
+        [
+          23.23,
+          0.28
+        ],
+        [
+          23.5,
+          0.17
+        ],
+        [
+          23.77,
+          0.18
+        ],
+        [
+          24.03,
+          0.12
+        ],
+        [
+          24.3,
+          0.3
+        ],
+        [
+          24.57,
+          0.54
+        ],
+        [
+          24.83,
+          0.68
+        ],
+        [
+          25.1,
+          0.47
+        ],
+        [
+          25.37,
+          0.3
+        ],
+        [
+          25.63,
+          0.49
+        ],
+        [
+          25.9,
+          0.59
+        ],
+        [
+          26.17,
+          0.43
+        ],
+        [
+          26.43,
+          0.45
+        ],
+        [
+          26.7,
+          0.92
+        ],
+        [
+          26.97,
+          1.15
+        ],
+        [
+          27.23,
+          0.58
+        ],
+        [
+          27.5,
+          0.21
+        ],
+        [
+          27.77,
+          0.36
+        ],
+        [
+          28.03,
+          0.92
+        ],
+        [
+          28.3,
+          1.1
+        ],
+        [
+          28.57,
+          0.59
+        ],
+        [
+          28.83,
+          0.28
+        ],
+        [
+          29.1,
+          0.22
+        ],
+        [
+          29.37,
+          1.49
+        ],
+        [
+          29.63,
+          3.46
+        ],
+        [
+          29.9,
+          0.7
+        ],
+        [
+          30.17,
+          0.27
+        ],
+        [
+          30.43,
+          0.19
+        ],
+        [
+          30.7,
+          0.16
+        ],
+        [
+          30.97,
+          0.14
+        ],
+        [
+          31.23,
+          0.17
+        ],
+        [
+          31.5,
+          0.12
+        ],
+        [
+          31.77,
+          0.1
+        ],
+        [
+          32.03,
+          0.06
+        ],
+        [
+          32.3,
+          0.05
+        ],
+        [
+          32.57,
+          0.07
+        ],
+        [
+          32.83,
+          0.07
+        ],
+        [
+          33.1,
+          0.06
+        ],
+        [
+          33.37,
+          0.06
+        ],
+        [
+          33.63,
+          0.06
+        ],
+        [
+          33.9,
+          0.08
+        ],
+        [
+          34.17,
+          0.05
+        ]
+      ],
+      "chuqqilar": [
+        0.5,
+        0.667,
+        1.233,
+        1.333,
+        1.567,
+        1.667,
+        2.6,
+        2.667,
+        4.0,
+        4.9,
+        4.967,
+        6.7,
+        7.367,
+        9.267,
+        13.433,
+        14.467,
+        17.567,
+        20.167,
+        20.667,
+        22.367,
+        29.667,
+        29.767
+      ],
+      "silliq_otishlar": [
+        {
+          "boshi": 1.133,
+          "oxiri": 1.6,
+          "kuch": 48.4
+        },
+        {
+          "boshi": 1.667,
+          "oxiri": 1.867,
+          "kuch": 91.6
+        },
+        {
+          "boshi": 4.0,
+          "oxiri": 4.133,
+          "kuch": 13.4
+        },
+        {
+          "boshi": 4.967,
+          "oxiri": 4.967,
+          "kuch": 92.9
+        },
+        {
+          "boshi": 7.367,
+          "oxiri": 7.367,
+          "kuch": 68.2
+        },
+        {
+          "boshi": 9.267,
+          "oxiri": 9.267,
+          "kuch": 25.7
+        },
+        {
+          "boshi": 14.467,
+          "oxiri": 14.533,
+          "kuch": 201.7
+        },
+        {
+          "boshi": 22.367,
+          "oxiri": 22.467,
+          "kuch": 144.3
+        }
+      ]
+    },
+    "rang": {
+      "palitra": [
+        {
+          "hex": "#0B0502",
+          "ulush": 0.371
+        },
+        {
+          "hex": "#FCF8ED",
+          "ulush": 0.24
+        },
+        {
+          "hex": "#0B0905",
+          "ulush": 0.147
+        },
+        {
+          "hex": "#AC6D25",
+          "ulush": 0.115
+        },
+        {
+          "hex": "#150C05",
+          "ulush": 0.075
+        },
+        {
+          "hex": "#3C2113",
+          "ulush": 0.052
+        }
+      ],
+      "yoruglik": 0.312,
+      "kontrast": 0.966,
+      "toyinganlik": 0.566,
+      "fon": "qorong'i"
+    },
+    "ovoz": {
+      "lufs": -18.2,
+      "true_peak_dbfs": 0.5,
+      "lra": 5.4,
+      "zarbalar_soni": 20,
+      "zarbalar": [
+        {
+          "vaqt": 0.42,
+          "db": -12.9,
+          "kotarilish_db": 9.9
+        },
+        {
+          "vaqt": 0.51,
+          "db": -5.5,
+          "kotarilish_db": 10.0
+        },
+        {
+          "vaqt": 0.94,
+          "db": -4.3,
+          "kotarilish_db": 19.8
+        },
+        {
+          "vaqt": 1.36,
+          "db": -5.0,
+          "kotarilish_db": 23.8
+        },
+        {
+          "vaqt": 1.57,
+          "db": -7.6,
+          "kotarilish_db": 12.4
+        },
+        {
+          "vaqt": 1.82,
+          "db": -2.1,
+          "kotarilish_db": 10.4
+        },
+        {
+          "vaqt": 2.36,
+          "db": -10.4,
+          "kotarilish_db": 14.3
+        },
+        {
+          "vaqt": 4.59,
+          "db": -5.2,
+          "kotarilish_db": 11.9
+        },
+        {
+          "vaqt": 6.62,
+          "db": -5.2,
+          "kotarilish_db": 14.0
+        },
+        {
+          "vaqt": 9.85,
+          "db": -3.8,
+          "kotarilish_db": 12.3
+        },
+        {
+          "vaqt": 11.67,
+          "db": -6.9,
+          "kotarilish_db": 9.3
+        },
+        {
+          "vaqt": 12.28,
+          "db": -6.2,
+          "kotarilish_db": 11.5
+        },
+        {
+          "vaqt": 12.94,
+          "db": -10.3,
+          "kotarilish_db": 9.0
+        },
+        {
+          "vaqt": 14.55,
+          "db": -9.4,
+          "kotarilish_db": 9.1
+        },
+        {
+          "vaqt": 16.72,
+          "db": -4.0,
+          "kotarilish_db": 15.0
+        },
+        {
+          "vaqt": 20.77,
+          "db": 0.0,
+          "kotarilish_db": 18.4
+        },
+        {
+          "vaqt": 21.86,
+          "db": -7.9,
+          "kotarilish_db": 11.3
+        },
+        {
+          "vaqt": 23.1,
+          "db": -5.2,
+          "kotarilish_db": 9.7
+        },
+        {
+          "vaqt": 26.31,
+          "db": -5.6,
+          "kotarilish_db": 9.5
+        },
+        {
+          "vaqt": 31.04,
+          "db": -7.0,
+          "kotarilish_db": 10.6
+        }
+      ],
+      "zarba_oraliq_median": 1.24,
+      "izoh": "to'lqin o'lchovi; ovoz mazmuni (musiqa janri, so'z) eshitilmagan"
+    },
+    "sinxron": {
+      "kesim": {
+        "hodisalar": 7,
+        "zarbaga_tushgan_foiz": 0.0,
+        "median_siljish_ms": null
+      },
+      "harakat_chuqqisi": {
+        "hodisalar": 22,
+        "zarbaga_tushgan_foiz": 13.6,
+        "median_siljish_ms": 10
+      }
+    },
+    "odam": {
+      "manba": "mediapipe",
+      "odam_bor_ulush": 0.17,
+      "bosh_harakat_hududi": [
+        -128,
+        266,
+        885,
+        974
+      ],
+      "matn_tasmasi": {
+        "x": 40,
+        "y": 1829,
+        "w": 640,
+        "h": 0
+      },
+      "spiker_video": false
+    }
+  },
+  "toifalar": [
+    "2d_motion",
+    "kinetik_tipografiya",
+    "obyekt_animatsiya",
+    "otish",
+    "rang"
+  ],
+  "texnikalar": [
+    {
+      "toifa": "rang",
+      "nom": "Iliq tun palitrasi",
+      "nima_uchun": "Qora fonda bitta iliq nur rangi ko'zni bitta nuqtaga yig'adi",
+      "qanday": "Iliq qora fon, to'q sariq nur, oltin urg'u, sutrang matn",
+      "qachon": "Premium, sokin, texnologik mavzu; grafik sahnalar foni",
+      "ishonch": "korilgan",
+      "teglar": [
+        "qorong'i_fon",
+        "iliq",
+        "nur"
+      ],
+      "parametrlar": {
+        "ranglar": [
+          "#0B0705",
+          "#FF7A14",
+          "#FFC04A",
+          "#FFF6EA"
+        ]
+      },
+      "mos": [
+        "nur",
+        "shisha"
+      ],
+      "zid": [
+        "qog'oz",
+        "yorug'_fon"
+      ],
+      "foydalanish": [],
+      "takrorlash": null,
+      "pasport": "uslublar/nur-chiziq/STYLE.md",
+      "id": "Re51978bd-T1",
+      "baho": null,
+      "manba": {
+        "ref": "Re51978bd",
+        "nom": "Motionsmate — nur chiziq, qorong'i iliq"
+      }
+    },
+    {
+      "toifa": "2d_motion",
+      "nom": "Yo'lboshchi nuqta",
+      "nima_uchun": "Bitta harakatlanuvchi nuqta ko'zni sahnadan sahnaga olib boradi, montaj yaxlit ko'rinadi",
+      "qanday": "Oq nuqta orqasidan so'nuvchi chiziq bilan yuradi va har yangi elementni o'zi ochadi; bitta nuqta, bitta yo'l",
+      "qachon": "Ketma-ket fikrlarni bog'lash, sanash, kirish sahnasi",
+      "ishonch": "korilgan",
+      "teglar": [
+        "nur",
+        "nuqta",
+        "yo'l",
+        "bog'lash"
+      ],
+      "parametrlar": {
+        "davomiylik_s": 0.5
+      },
+      "mos": [
+        "qorong'i_fon"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "takrorlash": "Shape nuqta + Trim Paths iz, Position yo'li egri, iz uchun Echo yoki trim end kechikishi",
+      "pasport": "uslublar/nur-chiziq/STYLE.md",
+      "id": "Re51978bd-T2",
+      "baho": null,
+      "manba": {
+        "ref": "Re51978bd",
+        "nom": "Motionsmate — nur chiziq, qorong'i iliq"
+      }
+    },
+    {
+      "toifa": "obyekt_animatsiya",
+      "nom": "Kapsula yoritish",
+      "nima_uchun": "Kontur chizilishi elementni 'yoqadi' — matn kirishidan oldin kutish hosil qiladi",
+      "qanday": "Nuqta kapsula konturini ≈0.5 s da chizib chiqadi, kontur cho'g'lanadi, keyin matn chapdan ochiladi",
+      "qachon": "Kalit so'z, CTA, ro'yxat elementi",
+      "ishonch": "korilgan",
+      "teglar": [
+        "kapsula",
+        "nur",
+        "kontur",
+        "cta"
+      ],
+      "parametrlar": {
+        "davomiylik_s": 0.5
+      },
+      "mos": [
+        "nur",
+        "qorong'i_fon"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "takrorlash": "Rounded rect stroke + Trim Paths 0→100, Glow; matn Linear Wipe yoki maska",
+      "pasport": "uslublar/nur-chiziq/STYLE.md",
+      "id": "Re51978bd-T3",
+      "baho": null,
+      "manba": {
+        "ref": "Re51978bd",
+        "nom": "Motionsmate — nur chiziq, qorong'i iliq"
+      }
+    },
+    {
+      "toifa": "otish",
+      "nom": "Erigan nur ochilishi",
+      "nima_uchun": "Yorug'lik to'lqini o'tish va matn ochilishini bitta harakatga birlashtiradi",
+      "qanday": "Nur to'lqini ekrandan o'tadi, orqasidan keyingi matn yoki sahna paydo bo'ladi",
+      "qachon": "Sahna almashishi, fikrdan fikrga o'tish",
+      "ishonch": "korilgan",
+      "teglar": [
+        "nur",
+        "to'lqin",
+        "otish"
+      ],
+      "parametrlar": {
+        "davomiylik_s": 0.4
+      },
+      "mos": [
+        "qorong'i_fon"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "takrorlash": null,
+      "pasport": "uslublar/nur-chiziq/STYLE.md",
+      "id": "Re51978bd-T4",
+      "baho": null,
+      "manba": {
+        "ref": "Re51978bd",
+        "nom": "Motionsmate — nur chiziq, qorong'i iliq"
+      }
+    },
+    {
+      "toifa": "kinetik_tipografiya",
+      "nom": "Shisha kapsula plashka",
+      "nima_uchun": "Yarim shaffof plashka matnni fondan ajratadi, lekin fonni yopmaydi",
+      "qanday": "Yarim shaffof kapsula, ingichka yorug' hoshiya, orqasi xira (backdrop blur), belgi + qalin matn + kichik izoh",
+      "qachon": "Afzallik, xususiyat, qisqa xulosa",
+      "ishonch": "korilgan",
+      "teglar": [
+        "shisha",
+        "kapsula",
+        "plashka"
+      ],
+      "parametrlar": {
+        "davomiylik_s": 0.4
+      },
+      "mos": [
+        "nur",
+        "spiker"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "takrorlash": null,
+      "pasport": "uslublar/nur-chiziq/STYLE.md",
+      "id": "Re51978bd-T5",
+      "baho": null,
+      "manba": {
+        "ref": "Re51978bd",
+        "nom": "Motionsmate — nur chiziq, qorong'i iliq"
+      }
+    },
+    {
+      "toifa": "obyekt_animatsiya",
+      "nom": "Kapsula belgisi aylanib joyiga tushishi",
+      "nima_uchun": "Belgi kapsula ochilishi bilan bir vaqtda aylanib to'xtaydi — kapsula 'tirik' bo'ladi, ko'z belgidan matnga o'tadi",
+      "qanday": "Kapsula paydo bo'lgan zahoti belgi tez boshlanib yumshoq to'xtaydi: chapga ~108 px (720 kenglikda) siljiydi va −111° aylanadi; matn belgidan o'ngda maska bilan ochiladi",
+      "qachon": "Xususiyat yoki xulosa plashkasi, CTA kapsulasi",
+      "ishonch": "olchangan",
+      "olchov": {
+        "vosita": "harakat.py kuzat --boshi 7.45 --oxiri 8.5 --quti 225,590,110,110; kadr.py zich 7.5–8.5",
+        "fayllar": [
+          "olchov/kapsula_yulduz_egri.json",
+          "olchov/kapsula_yulduz_iz.jpg",
+          "olchov/kapsula_zich.jpg"
+        ],
+        "cheklov": "Belgi 7.43 s da kadrda paydo bo'ladi (7.3 s da yo'q — kuzatuvchi nuqta topmadi), shuning uchun boshlanishi allaqachon harakatda; masshtab o'lchovi (100→69) ishonchsiz: linear xato moslikdan yaxshi emas, aylanish ta'siri bo'lishi mumkin"
+      },
+      "vaqtlar": [
+        [
+          7.43,
+          8.3
+        ]
+      ],
+      "parametrlar": {
+        "davomiylik_s": 0.87,
+        "x_px_720": [
+          280,
+          172
+        ],
+        "burilish_deg": [
+          0,
+          -111.4
+        ],
+        "x_influence": {
+          "chiqish": 1,
+          "kirish": 73
+        },
+        "burilish_influence": {
+          "chiqish": 1,
+          "kirish": 76
+        },
+        "joyiga_tushish_s": 8.3,
+        "overshoot": false
+      },
+      "teglar": [
+        "kapsula",
+        "belgi",
+        "aylanish",
+        "nur",
+        "ease_out"
+      ],
+      "mos": [
+        "nur",
+        "shisha",
+        "qorong'i_fon"
+      ],
+      "zid": [],
+      "foydalanish": [
+        "xususiyat",
+        "cta"
+      ],
+      "takrorlash": "Belgi qatlami: Position X 2 kalit (0.87 s), Rotation 0→−111°; chiqish influence 1 (boshida tezlik bor — birinchi kalitga speed bering), kirish 73–76; kapsula ochilishi bilan bir kadrda boshlansin",
+      "id": "Re51978bd-T6",
+      "baho": null,
+      "manba": {
+        "ref": "Re51978bd",
+        "nom": "Motionsmate — nur chiziq, qorong'i iliq"
+      }
+    }
+  ],
+  "kadrlar": {
+    "umumiy": "umumiy.jpg",
+    "sahnalar": "sahnalar.jpg"
+  }
+}

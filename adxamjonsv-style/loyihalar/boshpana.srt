@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:00,900
+Studentmisiz,
+
+2
+00:00:00,900 --> 00:00:01,850
+oilangiz bormi?
+
+3
+00:00:01,850 --> 00:00:04,500
+Yoki bir o‘zingiz yashashni reja qilyapsizmi?
+
+4
+00:00:04,500 --> 00:00:06,200
+Boshpanaga murojaat qiling.
+
+5
+00:00:06,200 --> 00:00:08,150
+Kim bo‘lishingizdan qat’i nazar,
+
+6
+00:00:08,150 --> 00:00:11,000
+lokatsiyangiz, sharoitingiz va budjetingizdan kelib chiqqan holda
+
+7
+00:00:11,000 --> 00:00:13,100
+sizga mos uyni topib beramiz.

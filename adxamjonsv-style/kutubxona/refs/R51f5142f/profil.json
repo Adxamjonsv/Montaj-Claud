@@ -1,0 +1,1408 @@
+{
+  "id": "R51f5142f",
+  "nom": "Vandmark — daftar, perspektiva kartochka",
+  "tahlil_sanasi": "2026-12-19",
+  "fayl": {
+    "yollar": [
+      "C:\\Users\\qurbo\\Downloads\\Vandmark712_pindown.io_1797454291.mp4"
+    ],
+    "sha1": "51f5142f26562b9dff437516de6bd753433b97a5",
+    "hajm": 2104819
+  },
+  "video": {
+    "davomiylik": 33.045,
+    "kenglik": 720,
+    "balandlik": 1280,
+    "fps": 60.0,
+    "ovoz": true
+  },
+  "avtomatik": {
+    "kesimlar": [],
+    "qotgan_oraliqlar": [
+      {
+        "boshi": 0.0,
+        "oxiri": 0.1
+      },
+      {
+        "boshi": 3.2,
+        "oxiri": 3.3
+      },
+      {
+        "boshi": 3.467,
+        "oxiri": 3.65
+      },
+      {
+        "boshi": 4.033,
+        "oxiri": 4.9
+      },
+      {
+        "boshi": 6.133,
+        "oxiri": 6.367
+      },
+      {
+        "boshi": 7.483,
+        "oxiri": 7.65
+      },
+      {
+        "boshi": 9.0,
+        "oxiri": 9.233
+      },
+      {
+        "boshi": 11.1,
+        "oxiri": 11.417
+      },
+      {
+        "boshi": 17.533,
+        "oxiri": 17.9
+      },
+      {
+        "boshi": 18.117,
+        "oxiri": 19.083
+      },
+      {
+        "boshi": 20.55,
+        "oxiri": 22.383
+      },
+      {
+        "boshi": 23.917,
+        "oxiri": 24.917
+      },
+      {
+        "boshi": 26.317,
+        "oxiri": 26.833
+      },
+      {
+        "boshi": 27.233,
+        "oxiri": 28.733
+      },
+      {
+        "boshi": 29.633,
+        "oxiri": 30.133
+      },
+      {
+        "boshi": 30.3,
+        "oxiri": null
+      }
+    ],
+    "qora": [],
+    "kadr_davomiyligi": {
+      "soni": 3,
+      "median": 11.73,
+      "ortacha": 11.02,
+      "min": 4.16,
+      "max": 17.16,
+      "keskin_kesimlar": 0,
+      "silliq_otishlar": 2,
+      "izoh": "kesim (scdet) + silliq o'tish nomzodlari (kadr farqi cho'qqisi); nomzodni kadrda tasdiqla"
+    },
+    "harakat": {
+      "ortacha": 1.24,
+      "p90": 3.66,
+      "tinch_ulush": 0.459,
+      "egri_025s": [
+        [
+          0.02,
+          0.24
+        ],
+        [
+          0.27,
+          0.3
+        ],
+        [
+          0.52,
+          0.17
+        ],
+        [
+          0.77,
+          0.72
+        ],
+        [
+          1.02,
+          0.37
+        ],
+        [
+          1.27,
+          0.14
+        ],
+        [
+          1.52,
+          0.11
+        ],
+        [
+          1.77,
+          0.1
+        ],
+        [
+          2.02,
+          0.67
+        ],
+        [
+          2.27,
+          3.04
+        ],
+        [
+          2.52,
+          2.18
+        ],
+        [
+          2.77,
+          1.34
+        ],
+        [
+          3.02,
+          0.24
+        ],
+        [
+          3.27,
+          0.11
+        ],
+        [
+          3.52,
+          0.29
+        ],
+        [
+          3.77,
+          0.47
+        ],
+        [
+          4.02,
+          0.04
+        ],
+        [
+          4.27,
+          0.0
+        ],
+        [
+          4.52,
+          0.0
+        ],
+        [
+          4.77,
+          0.53
+        ],
+        [
+          5.02,
+          4.48
+        ],
+        [
+          5.27,
+          8.37
+        ],
+        [
+          5.52,
+          0.72
+        ],
+        [
+          5.77,
+          0.45
+        ],
+        [
+          6.02,
+          0.14
+        ],
+        [
+          6.27,
+          0.16
+        ],
+        [
+          6.52,
+          1.06
+        ],
+        [
+          6.77,
+          1.7
+        ],
+        [
+          7.02,
+          1.66
+        ],
+        [
+          7.27,
+          0.4
+        ],
+        [
+          7.52,
+          0.5
+        ],
+        [
+          7.77,
+          0.77
+        ],
+        [
+          8.02,
+          0.8
+        ],
+        [
+          8.27,
+          1.08
+        ],
+        [
+          8.52,
+          0.31
+        ],
+        [
+          8.77,
+          0.26
+        ],
+        [
+          9.02,
+          0.14
+        ],
+        [
+          9.27,
+          1.39
+        ],
+        [
+          9.52,
+          0.79
+        ],
+        [
+          9.77,
+          0.78
+        ],
+        [
+          10.02,
+          1.36
+        ],
+        [
+          10.27,
+          1.2
+        ],
+        [
+          10.52,
+          0.86
+        ],
+        [
+          10.77,
+          0.4
+        ],
+        [
+          11.02,
+          0.05
+        ],
+        [
+          11.27,
+          0.08
+        ],
+        [
+          11.52,
+          0.72
+        ],
+        [
+          11.77,
+          1.68
+        ],
+        [
+          12.02,
+          2.83
+        ],
+        [
+          12.27,
+          3.99
+        ],
+        [
+          12.52,
+          4.3
+        ],
+        [
+          12.77,
+          2.31
+        ],
+        [
+          13.02,
+          1.04
+        ],
+        [
+          13.27,
+          1.25
+        ],
+        [
+          13.52,
+          1.1
+        ],
+        [
+          13.77,
+          2.09
+        ],
+        [
+          14.02,
+          4.0
+        ],
+        [
+          14.27,
+          2.38
+        ],
+        [
+          14.52,
+          1.45
+        ],
+        [
+          14.77,
+          0.87
+        ],
+        [
+          15.02,
+          0.93
+        ],
+        [
+          15.27,
+          0.87
+        ],
+        [
+          15.52,
+          0.73
+        ],
+        [
+          15.77,
+          0.56
+        ],
+        [
+          16.02,
+          0.31
+        ],
+        [
+          16.27,
+          0.64
+        ],
+        [
+          16.52,
+          1.17
+        ],
+        [
+          16.77,
+          4.78
+        ],
+        [
+          17.02,
+          7.55
+        ],
+        [
+          17.27,
+          0.68
+        ],
+        [
+          17.52,
+          0.06
+        ],
+        [
+          17.77,
+          0.75
+        ],
+        [
+          18.02,
+          0.17
+        ],
+        [
+          18.27,
+          0.03
+        ],
+        [
+          18.52,
+          0.01
+        ],
+        [
+          18.77,
+          0.01
+        ],
+        [
+          19.02,
+          3.29
+        ],
+        [
+          19.27,
+          4.7
+        ],
+        [
+          19.52,
+          5.6
+        ],
+        [
+          19.77,
+          1.62
+        ],
+        [
+          20.02,
+          0.39
+        ],
+        [
+          20.27,
+          0.13
+        ],
+        [
+          20.52,
+          0.03
+        ],
+        [
+          20.77,
+          0.0
+        ],
+        [
+          21.02,
+          0.0
+        ],
+        [
+          21.27,
+          0.0
+        ],
+        [
+          21.52,
+          0.0
+        ],
+        [
+          21.77,
+          0.01
+        ],
+        [
+          22.02,
+          0.0
+        ],
+        [
+          22.27,
+          2.68
+        ],
+        [
+          22.52,
+          6.47
+        ],
+        [
+          22.77,
+          3.05
+        ],
+        [
+          23.02,
+          0.84
+        ],
+        [
+          23.27,
+          2.1
+        ],
+        [
+          23.52,
+          1.59
+        ],
+        [
+          23.77,
+          0.4
+        ],
+        [
+          24.02,
+          0.0
+        ],
+        [
+          24.27,
+          0.0
+        ],
+        [
+          24.52,
+          0.0
+        ],
+        [
+          24.77,
+          1.27
+        ],
+        [
+          25.02,
+          7.89
+        ],
+        [
+          25.27,
+          6.25
+        ],
+        [
+          25.52,
+          2.41
+        ],
+        [
+          25.77,
+          2.04
+        ],
+        [
+          26.02,
+          0.92
+        ],
+        [
+          26.27,
+          0.19
+        ],
+        [
+          26.52,
+          0.3
+        ],
+        [
+          26.77,
+          2.5
+        ],
+        [
+          27.02,
+          1.27
+        ],
+        [
+          27.27,
+          0.0
+        ],
+        [
+          27.52,
+          0.0
+        ],
+        [
+          27.77,
+          0.01
+        ],
+        [
+          28.02,
+          0.0
+        ],
+        [
+          28.27,
+          0.0
+        ],
+        [
+          28.52,
+          0.31
+        ],
+        [
+          28.77,
+          10.61
+        ],
+        [
+          29.02,
+          1.82
+        ],
+        [
+          29.27,
+          1.17
+        ],
+        [
+          29.52,
+          0.47
+        ],
+        [
+          29.77,
+          0.05
+        ],
+        [
+          30.02,
+          0.14
+        ],
+        [
+          30.27,
+          0.08
+        ],
+        [
+          30.52,
+          0.04
+        ],
+        [
+          30.77,
+          0.04
+        ],
+        [
+          31.02,
+          0.04
+        ],
+        [
+          31.27,
+          0.05
+        ],
+        [
+          31.52,
+          0.05
+        ],
+        [
+          31.77,
+          0.05
+        ],
+        [
+          32.02,
+          0.04
+        ],
+        [
+          32.27,
+          0.05
+        ],
+        [
+          32.52,
+          0.05
+        ],
+        [
+          32.77,
+          0.05
+        ],
+        [
+          33.02,
+          0.01
+        ]
+      ],
+      "chuqqilar": [
+        5.4,
+        12.433,
+        12.533,
+        12.583,
+        12.633,
+        14.1,
+        17.017,
+        17.1,
+        17.133,
+        19.167,
+        19.533,
+        22.567,
+        22.6,
+        25.15,
+        26.9,
+        28.867
+      ],
+      "silliq_otishlar": [
+        {
+          "boshi": 17.133,
+          "oxiri": 17.183,
+          "kuch": 31.3
+        },
+        {
+          "boshi": 28.8,
+          "oxiri": 28.967,
+          "kuch": 13.3
+        }
+      ]
+    },
+    "rang": {
+      "palitra": [
+        {
+          "hex": "#FBFBFB",
+          "ulush": 0.48
+        },
+        {
+          "hex": "#FAF5EB",
+          "ulush": 0.17
+        },
+        {
+          "hex": "#E4E8F0",
+          "ulush": 0.164
+        },
+        {
+          "hex": "#C1CADA",
+          "ulush": 0.093
+        },
+        {
+          "hex": "#9296AF",
+          "ulush": 0.049
+        },
+        {
+          "hex": "#F7E7D0",
+          "ulush": 0.044
+        }
+      ],
+      "yoruglik": 0.928,
+      "kontrast": 0.291,
+      "toyinganlik": 0.054,
+      "fon": "yorug'"
+    },
+    "ovoz": {
+      "lufs": -17.0,
+      "true_peak_dbfs": -3.0,
+      "lra": 2.4,
+      "zarbalar_soni": 101,
+      "zarbalar": [
+        {
+          "vaqt": 0.35,
+          "db": -7.2,
+          "kotarilish_db": 112.8
+        },
+        {
+          "vaqt": 0.44,
+          "db": -9.2,
+          "kotarilish_db": 41.5
+        },
+        {
+          "vaqt": 0.88,
+          "db": -7.2,
+          "kotarilish_db": 83.1
+        },
+        {
+          "vaqt": 1.38,
+          "db": -7.2,
+          "kotarilish_db": 112.8
+        },
+        {
+          "vaqt": 1.88,
+          "db": -7.1,
+          "kotarilish_db": 10.7
+        },
+        {
+          "vaqt": 2.14,
+          "db": -17.5,
+          "kotarilish_db": 30.9
+        },
+        {
+          "vaqt": 2.27,
+          "db": -19.9,
+          "kotarilish_db": 19.4
+        },
+        {
+          "vaqt": 2.38,
+          "db": -6.3,
+          "kotarilish_db": 26.8
+        },
+        {
+          "vaqt": 2.8,
+          "db": -10.0,
+          "kotarilish_db": 30.3
+        },
+        {
+          "vaqt": 3.16,
+          "db": -10.2,
+          "kotarilish_db": 49.2
+        },
+        {
+          "vaqt": 3.24,
+          "db": -15.0,
+          "kotarilish_db": 37.2
+        },
+        {
+          "vaqt": 3.41,
+          "db": -7.6,
+          "kotarilish_db": 11.9
+        },
+        {
+          "vaqt": 3.66,
+          "db": -13.8,
+          "kotarilish_db": 12.3
+        },
+        {
+          "vaqt": 3.8,
+          "db": -17.6,
+          "kotarilish_db": 58.7
+        },
+        {
+          "vaqt": 3.93,
+          "db": -7.2,
+          "kotarilish_db": 51.8
+        },
+        {
+          "vaqt": 4.44,
+          "db": -7.3,
+          "kotarilish_db": 83.1
+        },
+        {
+          "vaqt": 4.96,
+          "db": -7.2,
+          "kotarilish_db": 112.8
+        },
+        {
+          "vaqt": 5.38,
+          "db": -28.5,
+          "kotarilish_db": 20.8
+        },
+        {
+          "vaqt": 5.48,
+          "db": -5.8,
+          "kotarilish_db": 25.1
+        },
+        {
+          "vaqt": 5.94,
+          "db": -7.6,
+          "kotarilish_db": 9.5
+        },
+        {
+          "vaqt": 6.21,
+          "db": -17.5,
+          "kotarilish_db": 49.8
+        },
+        {
+          "vaqt": 6.34,
+          "db": -19.1,
+          "kotarilish_db": 47.7
+        },
+        {
+          "vaqt": 6.46,
+          "db": -7.5,
+          "kotarilish_db": 61.3
+        },
+        {
+          "vaqt": 6.85,
+          "db": -10.6,
+          "kotarilish_db": 41.1
+        },
+        {
+          "vaqt": 6.93,
+          "db": -14.7,
+          "kotarilish_db": 28.0
+        },
+        {
+          "vaqt": 7.04,
+          "db": -9.4,
+          "kotarilish_db": 9.2
+        },
+        {
+          "vaqt": 7.23,
+          "db": -7.5,
+          "kotarilish_db": 33.5
+        },
+        {
+          "vaqt": 7.48,
+          "db": -7.3,
+          "kotarilish_db": 10.7
+        },
+        {
+          "vaqt": 7.73,
+          "db": -16.1,
+          "kotarilish_db": 14.5
+        },
+        {
+          "vaqt": 7.87,
+          "db": -17.0,
+          "kotarilish_db": 63.8
+        },
+        {
+          "vaqt": 7.98,
+          "db": -7.2,
+          "kotarilish_db": 58.5
+        },
+        {
+          "vaqt": 8.06,
+          "db": -7.8,
+          "kotarilish_db": 52.1
+        },
+        {
+          "vaqt": 8.37,
+          "db": -21.3,
+          "kotarilish_db": 69.0
+        },
+        {
+          "vaqt": 8.51,
+          "db": -6.6,
+          "kotarilish_db": 74.2
+        },
+        {
+          "vaqt": 8.99,
+          "db": -6.9,
+          "kotarilish_db": 38.9
+        },
+        {
+          "vaqt": 9.3,
+          "db": -10.2,
+          "kotarilish_db": 10.6
+        },
+        {
+          "vaqt": 9.5,
+          "db": -7.5,
+          "kotarilish_db": 19.5
+        },
+        {
+          "vaqt": 10.02,
+          "db": -7.0,
+          "kotarilish_db": 11.8
+        },
+        {
+          "vaqt": 10.27,
+          "db": -13.8,
+          "kotarilish_db": 20.0
+        },
+        {
+          "vaqt": 10.4,
+          "db": -19.8,
+          "kotarilish_db": 16.2
+        },
+        {
+          "vaqt": 10.54,
+          "db": -7.1,
+          "kotarilish_db": 28.5
+        },
+        {
+          "vaqt": 10.93,
+          "db": -10.6,
+          "kotarilish_db": 23.3
+        },
+        {
+          "vaqt": 11.3,
+          "db": -10.5,
+          "kotarilish_db": 19.5
+        },
+        {
+          "vaqt": 11.54,
+          "db": -7.8,
+          "kotarilish_db": 10.8
+        },
+        {
+          "vaqt": 11.8,
+          "db": -11.8,
+          "kotarilish_db": 11.2
+        },
+        {
+          "vaqt": 11.93,
+          "db": -16.0,
+          "kotarilish_db": 16.5
+        },
+        {
+          "vaqt": 12.09,
+          "db": -7.0,
+          "kotarilish_db": 26.4
+        },
+        {
+          "vaqt": 12.47,
+          "db": -21.9,
+          "kotarilish_db": 9.6
+        },
+        {
+          "vaqt": 12.57,
+          "db": -7.1,
+          "kotarilish_db": 19.2
+        },
+        {
+          "vaqt": 12.96,
+          "db": -21.6,
+          "kotarilish_db": 9.7
+        },
+        {
+          "vaqt": 13.07,
+          "db": -6.9,
+          "kotarilish_db": 21.7
+        },
+        {
+          "vaqt": 13.15,
+          "db": -8.6,
+          "kotarilish_db": 20.0
+        },
+        {
+          "vaqt": 13.57,
+          "db": -7.7,
+          "kotarilish_db": 21.5
+        },
+        {
+          "vaqt": 13.66,
+          "db": -8.0,
+          "kotarilish_db": 21.2
+        },
+        {
+          "vaqt": 14.08,
+          "db": -7.2,
+          "kotarilish_db": 10.0
+        },
+        {
+          "vaqt": 14.34,
+          "db": -17.4,
+          "kotarilish_db": 11.9
+        },
+        {
+          "vaqt": 14.47,
+          "db": -17.7,
+          "kotarilish_db": 10.3
+        },
+        {
+          "vaqt": 14.6,
+          "db": -7.0,
+          "kotarilish_db": 20.8
+        },
+        {
+          "vaqt": 14.99,
+          "db": -10.9,
+          "kotarilish_db": 17.0
+        },
+        {
+          "vaqt": 15.07,
+          "db": -13.2,
+          "kotarilish_db": 11.2
+        },
+        {
+          "vaqt": 15.36,
+          "db": -8.4,
+          "kotarilish_db": 17.6
+        },
+        {
+          "vaqt": 15.61,
+          "db": -7.3,
+          "kotarilish_db": 9.3
+        },
+        {
+          "vaqt": 15.86,
+          "db": -6.7,
+          "kotarilish_db": 16.4
+        },
+        {
+          "vaqt": 16.13,
+          "db": -5.9,
+          "kotarilish_db": 15.4
+        },
+        {
+          "vaqt": 16.66,
+          "db": -5.8,
+          "kotarilish_db": 9.0
+        },
+        {
+          "vaqt": 17.15,
+          "db": -5.4,
+          "kotarilish_db": 16.8
+        },
+        {
+          "vaqt": 17.65,
+          "db": -6.9,
+          "kotarilish_db": 23.6
+        },
+        {
+          "vaqt": 18.42,
+          "db": -10.0,
+          "kotarilish_db": 18.7
+        },
+        {
+          "vaqt": 18.66,
+          "db": -7.4,
+          "kotarilish_db": 20.2
+        },
+        {
+          "vaqt": 19.05,
+          "db": -9.1,
+          "kotarilish_db": 25.0
+        },
+        {
+          "vaqt": 19.44,
+          "db": -8.3,
+          "kotarilish_db": 21.3
+        },
+        {
+          "vaqt": 20.21,
+          "db": -5.7,
+          "kotarilish_db": 19.5
+        },
+        {
+          "vaqt": 20.7,
+          "db": -7.1,
+          "kotarilish_db": 9.1
+        },
+        {
+          "vaqt": 21.22,
+          "db": -5.5,
+          "kotarilish_db": 31.1
+        },
+        {
+          "vaqt": 21.58,
+          "db": -22.3,
+          "kotarilish_db": 11.2
+        },
+        {
+          "vaqt": 21.74,
+          "db": -6.3,
+          "kotarilish_db": 27.5
+        },
+        {
+          "vaqt": 22.48,
+          "db": -11.2,
+          "kotarilish_db": 18.7
+        },
+        {
+          "vaqt": 22.74,
+          "db": -7.1,
+          "kotarilish_db": 18.6
+        },
+        {
+          "vaqt": 23.13,
+          "db": -7.6,
+          "kotarilish_db": 25.8
+        },
+        {
+          "vaqt": 23.5,
+          "db": -7.3,
+          "kotarilish_db": 21.5
+        },
+        {
+          "vaqt": 24.64,
+          "db": -17.1,
+          "kotarilish_db": 15.1
+        },
+        {
+          "vaqt": 24.78,
+          "db": -6.5,
+          "kotarilish_db": 27.7
+        },
+        {
+          "vaqt": 25.29,
+          "db": -4.9,
+          "kotarilish_db": 31.0
+        },
+        {
+          "vaqt": 25.65,
+          "db": -21.4,
+          "kotarilish_db": 11.9
+        },
+        {
+          "vaqt": 25.79,
+          "db": -7.1,
+          "kotarilish_db": 25.4
+        },
+        {
+          "vaqt": 26.55,
+          "db": -12.0,
+          "kotarilish_db": 14.8
+        },
+        {
+          "vaqt": 26.82,
+          "db": -7.0,
+          "kotarilish_db": 12.9
+        },
+        {
+          "vaqt": 27.19,
+          "db": -8.6,
+          "kotarilish_db": 18.7
+        },
+        {
+          "vaqt": 27.57,
+          "db": -7.8,
+          "kotarilish_db": 18.2
+        },
+        {
+          "vaqt": 28.08,
+          "db": -9.8,
+          "kotarilish_db": 9.2
+        },
+        {
+          "vaqt": 28.32,
+          "db": -6.6,
+          "kotarilish_db": 15.4
+        },
+        {
+          "vaqt": 28.41,
+          "db": -8.4,
+          "kotarilish_db": 13.1
+        },
+        {
+          "vaqt": 28.87,
+          "db": -3.1,
+          "kotarilish_db": 9.5
+        },
+        {
+          "vaqt": 29.33,
+          "db": -6.2,
+          "kotarilish_db": 21.5
+        },
+        {
+          "vaqt": 29.84,
+          "db": -7.1,
+          "kotarilish_db": 15.4
+        },
+        {
+          "vaqt": 30.62,
+          "db": -12.2,
+          "kotarilish_db": 14.4
+        },
+        {
+          "vaqt": 30.87,
+          "db": -7.1,
+          "kotarilish_db": 17.5
+        },
+        {
+          "vaqt": 31.26,
+          "db": -7.7,
+          "kotarilish_db": 19.7
+        },
+        {
+          "vaqt": 31.63,
+          "db": -7.3,
+          "kotarilish_db": 17.8
+        },
+        {
+          "vaqt": 31.71,
+          "db": -8.9,
+          "kotarilish_db": 14.8
+        },
+        {
+          "vaqt": 32.4,
+          "db": -6.3,
+          "kotarilish_db": 14.2
+        }
+      ],
+      "zarba_oraliq_median": 0.27,
+      "izoh": "to'lqin o'lchovi; ovoz mazmuni (musiqa janri, so'z) eshitilmagan"
+    },
+    "sinxron": {
+      "kesim": null,
+      "harakat_chuqqisi": {
+        "hodisalar": 16,
+        "zarbaga_tushgan_foiz": 56.2,
+        "median_siljish_ms": 3
+      }
+    },
+    "odam": {
+      "manba": "mediapipe",
+      "odam_bor_ulush": 0.0,
+      "bosh_harakat_hududi": null,
+      "matn_tasmasi": {
+        "x": 40,
+        "y": 147,
+        "w": 640,
+        "h": 880
+      },
+      "spiker_video": false
+    }
+  },
+  "toifalar": [
+    "2d_motion",
+    "kamera",
+    "kinetik_tipografiya",
+    "kompozitsiya",
+    "rang"
+  ],
+  "texnikalar": [
+    {
+      "toifa": "kompozitsiya",
+      "nom": "Perspektiva panel",
+      "nima_uchun": "Orqaga yotgan panel chuqurlik beradi va ro'yxatni o'qishga tayyorlaydi",
+      "qanday": "Panel X bo'yicha −25…−35° yotadi, qatorlar navbati bilan chap-o'ngdan siljib kiradi (0.06 s oraliq)",
+      "qachon": "Ro'yxat, sanash, bir nechta shart",
+      "ishonch": "korilgan",
+      "teglar": [
+        "perspektiva",
+        "ro'yxat",
+        "3d_qatlam"
+      ],
+      "parametrlar": {
+        "burilish_x_deg": [
+          -35,
+          -25
+        ],
+        "stagger_s": 0.06,
+        "davomiylik_s": 0.4
+      },
+      "mos": [
+        "qog'oz",
+        "daftar"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "takrorlash": "3D qatlamlar, X Rotation, har qatorga 0.06 s siljigan kalitlar; 3D tartib uchun precompose (TEXNIK.md)",
+      "pasport": "uslublar/nur-chiziq/STYLE.md",
+      "id": "R51f5142f-T1",
+      "baho": null,
+      "manba": {
+        "ref": "R51f5142f",
+        "nom": "Vandmark — daftar, perspektiva kartochka"
+      }
+    },
+    {
+      "toifa": "2d_motion",
+      "nom": "Punktir yo'l",
+      "nima_uchun": "Yo'l chizig'i sahnalarni bitta xaritaga bog'laydi",
+      "qanday": "Punktir chiziq sahnadan sahnaga chizilib boradi, keyingi element yo'l oxirida paydo bo'ladi",
+      "qachon": "Jarayon, qadamlar, joydan joyga o'tish",
+      "ishonch": "korilgan",
+      "teglar": [
+        "yo'l",
+        "punktir",
+        "bog'lash",
+        "qog'oz"
+      ],
+      "parametrlar": {
+        "davomiylik_s": 0.4
+      },
+      "mos": [
+        "qog'oz"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "takrorlash": "Shape stroke Dashes + Trim Paths, kamera null yo'l bo'ylab",
+      "pasport": "uslublar/nur-chiziq/STYLE.md",
+      "id": "R51f5142f-T2",
+      "baho": null,
+      "manba": {
+        "ref": "R51f5142f",
+        "nom": "Vandmark — daftar, perspektiva kartochka"
+      }
+    },
+    {
+      "toifa": "rang",
+      "nom": "Oq qog'oz palitrasi",
+      "nima_uchun": "Yorug' neytral fon matnni o'qishli qiladi, rangli urg'ular kam bo'lsa ham ko'rinadi",
+      "qanday": "Oq / sut fon, kulrang-ko'k soyalar, siyohrang matn (palitra avtomatik o'lchovdan)",
+      "qachon": "Tushuntirish, qadamlar, ma'lumot",
+      "ishonch": "korilgan",
+      "teglar": [
+        "yorug'_fon",
+        "qog'oz"
+      ],
+      "parametrlar": {},
+      "mos": [
+        "qog'oz",
+        "daftar"
+      ],
+      "zid": [
+        "qorong'i_fon"
+      ],
+      "foydalanish": [],
+      "takrorlash": null,
+      "pasport": "uslublar/nur-chiziq/STYLE.md",
+      "id": "R51f5142f-T3",
+      "baho": null,
+      "manba": {
+        "ref": "R51f5142f",
+        "nom": "Vandmark — daftar, perspektiva kartochka"
+      }
+    },
+    {
+      "toifa": "kinetik_tipografiya",
+      "nom": "Daftar marker va ruchka",
+      "nima_uchun": "Qo'lda belgilash tabiiy urg'u beradi va matnni 'tirik' qiladi",
+      "qanday": "Marker so'z ostini bo'yaydi, ruchka belgilarni chizadi (trim ≈0.34 s)",
+      "qachon": "Kalit so'zni ajratish, ro'yxatni tasdiqlash",
+      "ishonch": "korilgan",
+      "teglar": [
+        "daftar",
+        "marker",
+        "qog'oz",
+        "urg'u"
+      ],
+      "parametrlar": {
+        "davomiylik_s": 0.34
+      },
+      "mos": [
+        "qog'oz"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "takrorlash": "Shape stroke + Trim Paths 0→100, 0.34 s, ease 15/85",
+      "pasport": "uslublar/qogoz-doska/STYLE.md",
+      "id": "R51f5142f-T4",
+      "baho": null,
+      "manba": {
+        "ref": "R51f5142f",
+        "nom": "Vandmark — daftar, perspektiva kartochka"
+      }
+    },
+    {
+      "toifa": "kamera",
+      "nom": "Dunyo kamerasi (doska)",
+      "nima_uchun": "Hamma element bitta katta maydonda — kamera uchishi sahna almashishini mantiqiy qiladi",
+      "qanday": "Bitta null (anchor, scale, rotation) kamera: uchish 0.3–0.5 s, keyin sekin 2–4% siljish va ±1.5° burilish",
+      "qachon": "Ko'p elementli tushuntirish, bir fikrdan ikkinchisiga o'tish",
+      "ishonch": "korilgan",
+      "teglar": [
+        "kamera",
+        "null",
+        "doska",
+        "qog'oz"
+      ],
+      "parametrlar": {
+        "davomiylik_s": 0.4,
+        "sekin_siljish_foiz": [
+          2,
+          4
+        ],
+        "burilish_deg": 1.5
+      },
+      "mos": [
+        "qog'oz",
+        "daftar"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "takrorlash": "Null parent hamma qatlamga; null Position/Scale/Rotation kalitlari; kamera uchganda yangi matn kirmaydi",
+      "pasport": "uslublar/qogoz-doska/STYLE.md",
+      "id": "R51f5142f-T5",
+      "baho": null,
+      "manba": {
+        "ref": "R51f5142f",
+        "nom": "Vandmark — daftar, perspektiva kartochka"
+      }
+    }
+  ],
+  "kadrlar": {
+    "umumiy": "umumiy.jpg",
+    "sahnalar": "sahnalar.jpg"
+  }
+}

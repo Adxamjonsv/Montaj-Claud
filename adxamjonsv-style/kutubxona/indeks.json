@@ -1,0 +1,715 @@
+{
+  "yangilandi": "2026-12-19T03:39:38",
+  "refs": [
+    {
+      "id": "R082e7ff1",
+      "nom": "subhashinich749 — oq minimal, stiker",
+      "toifalar": [
+        "2d_motion",
+        "kamera",
+        "tipografiya"
+      ],
+      "texnikalar": 4,
+      "davomiylik": 26.368,
+      "kadr_median_s": 26.22,
+      "fon": "yorug'",
+      "palitra": [
+        "#FDFDFD",
+        "#FBF2F1",
+        "#B88D8E",
+        "#E3E3E3",
+        "#DFBBB8"
+      ],
+      "spiker": false
+    },
+    {
+      "id": "R09f50b52",
+      "nom": "hasemgfx — yorug' ko'k uzun grafika",
+      "toifalar": [],
+      "texnikalar": 0,
+      "davomiylik": 104.341,
+      "kadr_median_s": 92.22,
+      "fon": "yorug'",
+      "palitra": [
+        "#EDF2F9",
+        "#D4E1F5",
+        "#F8F9FC",
+        "#A2BBE4",
+        "#5C84B8"
+      ],
+      "spiker": false
+    },
+    {
+      "id": "R38dde159",
+      "nom": "alimarel — spiker, katta raqam, telefon",
+      "toifalar": [
+        "2d_motion",
+        "infografika",
+        "kompozitsiya"
+      ],
+      "texnikalar": 4,
+      "davomiylik": 42.433,
+      "kadr_median_s": 2.27,
+      "fon": "qorong'i",
+      "palitra": [
+        "#0E0D0D",
+        "#22241A",
+        "#403F31",
+        "#070405",
+        "#82745B"
+      ],
+      "spiker": true
+    },
+    {
+      "id": "R51f5142f",
+      "nom": "Vandmark — daftar, perspektiva kartochka",
+      "toifalar": [
+        "2d_motion",
+        "kamera",
+        "kinetik_tipografiya",
+        "kompozitsiya",
+        "rang"
+      ],
+      "texnikalar": 5,
+      "davomiylik": 33.045,
+      "kadr_median_s": 11.73,
+      "fon": "yorug'",
+      "palitra": [
+        "#FBFBFB",
+        "#FAF5EB",
+        "#E4E8F0",
+        "#C1CADA",
+        "#9296AF"
+      ],
+      "spiker": false
+    },
+    {
+      "id": "R8be4d1ae",
+      "nom": "RealtorAlexandru — spiker, harf-maska",
+      "toifalar": [
+        "kinetik_tipografiya",
+        "otish"
+      ],
+      "texnikalar": 2,
+      "davomiylik": 58.771,
+      "kadr_median_s": 1.6,
+      "fon": "o'rta",
+      "palitra": [
+        "#B7AEA9",
+        "#95887D",
+        "#69614A",
+        "#323025",
+        "#D6D4D7"
+      ],
+      "spiker": true
+    },
+    {
+      "id": "Rc8d033ba",
+      "nom": "adstradigital — to'q ko'k reklama",
+      "toifalar": [],
+      "texnikalar": 0,
+      "davomiylik": 22.058,
+      "kadr_median_s": 4.66,
+      "fon": "qorong'i",
+      "palitra": [
+        "#FCFCFC",
+        "#081931",
+        "#040F1F",
+        "#204563",
+        "#AEA8B1"
+      ],
+      "spiker": false
+    },
+    {
+      "id": "Rce0c69b6",
+      "nom": "anasshaikhonwork — spiker, shisha bildirishnoma",
+      "toifalar": [
+        "2d_motion",
+        "kinetik_tipografiya",
+        "otish"
+      ],
+      "texnikalar": 3,
+      "davomiylik": 32.904,
+      "kadr_median_s": 3.44,
+      "fon": "o'rta",
+      "palitra": [
+        "#121D12",
+        "#ABADA6",
+        "#666241",
+        "#8A7E6D",
+        "#354435"
+      ],
+      "spiker": true
+    },
+    {
+      "id": "Rd983ccca",
+      "nom": "graphic1254 — to'q sariq grafika",
+      "toifalar": [],
+      "texnikalar": 0,
+      "davomiylik": 22.976,
+      "kadr_median_s": 2.85,
+      "fon": "o'rta",
+      "palitra": [
+        "#F8BB92",
+        "#F87323",
+        "#F9D8C0",
+        "#1D1510",
+        "#7E5235"
+      ],
+      "spiker": true
+    },
+    {
+      "id": "Re51978bd",
+      "nom": "Motionsmate — nur chiziq, qorong'i iliq",
+      "toifalar": [
+        "2d_motion",
+        "kinetik_tipografiya",
+        "obyekt_animatsiya",
+        "otish",
+        "rang"
+      ],
+      "texnikalar": 6,
+      "davomiylik": 34.368,
+      "kadr_median_s": 2.4,
+      "fon": "qorong'i",
+      "palitra": [
+        "#0B0502",
+        "#FCF8ED",
+        "#0B0905",
+        "#AC6D25",
+        "#150C05"
+      ],
+      "spiker": false
+    }
+  ],
+  "texnikalar": [
+    {
+      "id": "R082e7ff1-T1",
+      "nom": "Vertikal siljish + motion blur",
+      "toifa": "kamera",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "kamera",
+        "vertikal",
+        "motion_blur",
+        "oq_fon"
+      ],
+      "mos": [
+        "yorug'_fon"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Ro'yxat bo'ylab yurish, sahna almashishi",
+      "nima_uchun": "Tez vertikal kamera harakati sahnalarni bitta lentaga bog'laydi",
+      "qanday": "Kamera pastga/tepaga tez siljiydi, harakat paytida motion blur",
+      "ref": "R082e7ff1"
+    },
+    {
+      "id": "R082e7ff1-T2",
+      "nom": "Stiker yopishishi",
+      "toifa": "2d_motion",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "stiker",
+        "qog'oz",
+        "overshoot"
+      ],
+      "mos": [
+        "qog'oz",
+        "daftar"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Element qo'shilishi, sanash, belgi",
+      "nima_uchun": "Ortiqcha masshtab va qaytish 'yopishdi' hissini beradi",
+      "qanday": "Masshtab 150 → 97 → 100 %, 0.3 s, ozgina burilish va soya",
+      "ref": "R082e7ff1"
+    },
+    {
+      "id": "R082e7ff1-T3",
+      "nom": "Tushib ketish",
+      "toifa": "2d_motion",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "stiker",
+        "chiqish",
+        "qog'oz"
+      ],
+      "mos": [
+        "qog'oz"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Inkor, olib tashlash, 'kerak emas'",
+      "nima_uchun": "Elementning burilib tushishi 'olib tashlash' yoki yo'qotish ma'nosini beradi",
+      "qanday": "Stiker burilib pastga uchib ketadi (gravitatsiya: sekin boshlanib tezlashadi)",
+      "ref": "R082e7ff1"
+    },
+    {
+      "id": "R082e7ff1-T4",
+      "nom": "Qalin + italic juftlik",
+      "toifa": "tipografiya",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "juftlik",
+        "italic",
+        "ierarxiya"
+      ],
+      "mos": [
+        "qog'oz",
+        "nur"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Sarlavha, kalit fikr",
+      "nima_uchun": "Ikki xil vazn ierarxiya beradi: kichik italic kirish, katta qalin asosiy so'z",
+      "qanday": "Kichik italic qator (Georgia Italic) + ostida katta qalin so'z (Inter 700–800)",
+      "ref": "R082e7ff1"
+    },
+    {
+      "id": "R38dde159-T1",
+      "nom": "Gradientli katta belgi",
+      "toifa": "infografika",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "raqam",
+        "katta_belgi",
+        "gradient"
+      ],
+      "mos": [
+        "qorong'i_fon",
+        "spiker"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Raqam, qadam raqami, foiz",
+      "nima_uchun": "Ulkan raqam/belgi ma'noni bir qarashda beradi, pastki so'nish uni fonga bog'laydi",
+      "qanday": "Tepasi yorug', pasti shaffoflashadigan gradientli katta raqam yoki belgi",
+      "ref": "R38dde159"
+    },
+    {
+      "id": "R38dde159-T2",
+      "nom": "1–2–3 qadam ko'rsatkichi",
+      "toifa": "infografika",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "qadam",
+        "ro'yxat",
+        "raqam"
+      ],
+      "mos": [],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Jarayon, ko'rsatma",
+      "nima_uchun": "Qadamlar soni oldindan ko'rinsa, tomoshabin jarayonni kuzatadi",
+      "qanday": "Raqamlangan qadamlar ketma-ket yonadi",
+      "ref": "R38dde159"
+    },
+    {
+      "id": "R38dde159-T3",
+      "nom": "Spiker tagida qorong'i gradient",
+      "toifa": "kompozitsiya",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "spiker",
+        "gradient",
+        "o'qishlilik",
+        "matn_kokrakdan_past"
+      ],
+      "mos": [
+        "spiker"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Spikerli kadrda har qanday matn",
+      "nima_uchun": "Pastdan qorong'ilashish matnni o'qishli qiladi va yuzga tegmaydi",
+      "qanday": "Kadr pastidan 35–45% balandlikkacha qorong'i gradient, matn uning ustida",
+      "ref": "R38dde159"
+    },
+    {
+      "id": "R38dde159-T4",
+      "nom": "Telefon ekranidagi spiker",
+      "toifa": "2d_motion",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "telefon",
+        "cta",
+        "spiker"
+      ],
+      "mos": [
+        "spiker"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "CTA: qo'ng'iroq qiling, murojaat qiling",
+      "nima_uchun": "Spikerni telefon ichiga qo'yish 'qo'ng'iroq / aloqa' ma'nosini beradi",
+      "qanday": "Spiker telefon ekranida, pastda gradient, yashil tugma silkinib bosiladi, to'lqin halqalar",
+      "ref": "R38dde159"
+    },
+    {
+      "id": "R51f5142f-T1",
+      "nom": "Perspektiva panel",
+      "toifa": "kompozitsiya",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "perspektiva",
+        "ro'yxat",
+        "3d_qatlam"
+      ],
+      "mos": [
+        "qog'oz",
+        "daftar"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Ro'yxat, sanash, bir nechta shart",
+      "nima_uchun": "Orqaga yotgan panel chuqurlik beradi va ro'yxatni o'qishga tayyorlaydi",
+      "qanday": "Panel X bo'yicha −25…−35° yotadi, qatorlar navbati bilan chap-o'ngdan siljib kiradi (0.06 s oraliq)",
+      "ref": "R51f5142f"
+    },
+    {
+      "id": "R51f5142f-T2",
+      "nom": "Punktir yo'l",
+      "toifa": "2d_motion",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "yo'l",
+        "punktir",
+        "bog'lash",
+        "qog'oz"
+      ],
+      "mos": [
+        "qog'oz"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Jarayon, qadamlar, joydan joyga o'tish",
+      "nima_uchun": "Yo'l chizig'i sahnalarni bitta xaritaga bog'laydi",
+      "qanday": "Punktir chiziq sahnadan sahnaga chizilib boradi, keyingi element yo'l oxirida paydo bo'ladi",
+      "ref": "R51f5142f"
+    },
+    {
+      "id": "R51f5142f-T3",
+      "nom": "Oq qog'oz palitrasi",
+      "toifa": "rang",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "yorug'_fon",
+        "qog'oz"
+      ],
+      "mos": [
+        "qog'oz",
+        "daftar"
+      ],
+      "zid": [
+        "qorong'i_fon"
+      ],
+      "foydalanish": [],
+      "qachon": "Tushuntirish, qadamlar, ma'lumot",
+      "nima_uchun": "Yorug' neytral fon matnni o'qishli qiladi, rangli urg'ular kam bo'lsa ham ko'rinadi",
+      "qanday": "Oq / sut fon, kulrang-ko'k soyalar, siyohrang matn (palitra avtomatik o'lchovdan)",
+      "ref": "R51f5142f"
+    },
+    {
+      "id": "R51f5142f-T4",
+      "nom": "Daftar marker va ruchka",
+      "toifa": "kinetik_tipografiya",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "daftar",
+        "marker",
+        "qog'oz",
+        "urg'u"
+      ],
+      "mos": [
+        "qog'oz"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Kalit so'zni ajratish, ro'yxatni tasdiqlash",
+      "nima_uchun": "Qo'lda belgilash tabiiy urg'u beradi va matnni 'tirik' qiladi",
+      "qanday": "Marker so'z ostini bo'yaydi, ruchka belgilarni chizadi (trim ≈0.34 s)",
+      "ref": "R51f5142f"
+    },
+    {
+      "id": "R51f5142f-T5",
+      "nom": "Dunyo kamerasi (doska)",
+      "toifa": "kamera",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "kamera",
+        "null",
+        "doska",
+        "qog'oz"
+      ],
+      "mos": [
+        "qog'oz",
+        "daftar"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Ko'p elementli tushuntirish, bir fikrdan ikkinchisiga o'tish",
+      "nima_uchun": "Hamma element bitta katta maydonda — kamera uchishi sahna almashishini mantiqiy qiladi",
+      "qanday": "Bitta null (anchor, scale, rotation) kamera: uchish 0.3–0.5 s, keyin sekin 2–4% siljish va ±1.5° burilish",
+      "ref": "R51f5142f"
+    },
+    {
+      "id": "R8be4d1ae-T1",
+      "nom": "Harf-maska o'tish",
+      "toifa": "otish",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "maska",
+        "harf",
+        "otish"
+      ],
+      "mos": [],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Brend nomi, kuchli so'zdan keyingi sahnaga o'tish",
+      "nima_uchun": "Matn shaklidan keyingi kadr ochilishi so'z va tasvirni bog'laydi",
+      "qanday": "Ulkan harf 0.35–0.5 s da kattalashadi, ichida keyingi kadr ochiladi",
+      "ref": "R8be4d1ae"
+    },
+    {
+      "id": "R8be4d1ae-T2",
+      "nom": "Blok so'zlar terilishi",
+      "toifa": "kinetik_tipografiya",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "so'zma-so'z",
+        "blok",
+        "spiker"
+      ],
+      "mos": [
+        "spiker"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Spiker gapi ustida qisqa tezis",
+      "nima_uchun": "So'zlar bloklarda ustma-ust teriladi — ritm va urg'u beradi",
+      "qanday": "So'zlar ustma-ust bloklar bo'lib kiradi, kichik ingichka + katta qalin",
+      "ref": "R8be4d1ae"
+    },
+    {
+      "id": "Rce0c69b6-T1",
+      "nom": "Spiker ustida so'zma-so'z matn",
+      "toifa": "kinetik_tipografiya",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "so'zma-so'z",
+        "spiker",
+        "subtitr"
+      ],
+      "mos": [
+        "spiker"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Har qanday spikerli segment",
+      "nima_uchun": "So'zlar ovoz bilan birga chiqsa, ovozsiz ko'rganda ham gap tushuniladi",
+      "qanday": "Spiker gapi so'zma-so'z chiqadi, kalit so'z boshqa rang yoki kattalikda",
+      "ref": "Rce0c69b6"
+    },
+    {
+      "id": "Rce0c69b6-T2",
+      "nom": "Blur almashish",
+      "toifa": "otish",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "blur",
+        "otish",
+        "tez"
+      ],
+      "mos": [
+        "spiker"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Spiker kadrlari orasida, ritmli montaj",
+      "nima_uchun": "Qisqa xiralik kesimni yumshatadi, lekin tezlikni saqlaydi",
+      "qanday": "Kadr 0.1 s xiralashadi, keyingisi 0.15 s da tiniqlashadi",
+      "ref": "Rce0c69b6"
+    },
+    {
+      "id": "Rce0c69b6-T3",
+      "nom": "Shisha bildirishnoma",
+      "toifa": "2d_motion",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "shisha",
+        "bildirishnoma",
+        "kapsula"
+      ],
+      "mos": [
+        "spiker",
+        "nur"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Yangilik, taklif, eslatma",
+      "nima_uchun": "Telefon bildirishnomasi shakli tanish — xabar 'kelgan' hissini beradi",
+      "qanday": "Yarim shaffof bildirishnoma kartasi tepadan tushadi, yorug'lik chaqnashi",
+      "ref": "Rce0c69b6"
+    },
+    {
+      "id": "Re51978bd-T1",
+      "nom": "Iliq tun palitrasi",
+      "toifa": "rang",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "qorong'i_fon",
+        "iliq",
+        "nur"
+      ],
+      "mos": [
+        "nur",
+        "shisha"
+      ],
+      "zid": [
+        "qog'oz",
+        "yorug'_fon"
+      ],
+      "foydalanish": [],
+      "qachon": "Premium, sokin, texnologik mavzu; grafik sahnalar foni",
+      "nima_uchun": "Qora fonda bitta iliq nur rangi ko'zni bitta nuqtaga yig'adi",
+      "qanday": "Iliq qora fon, to'q sariq nur, oltin urg'u, sutrang matn",
+      "ref": "Re51978bd"
+    },
+    {
+      "id": "Re51978bd-T2",
+      "nom": "Yo'lboshchi nuqta",
+      "toifa": "2d_motion",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "nur",
+        "nuqta",
+        "yo'l",
+        "bog'lash"
+      ],
+      "mos": [
+        "qorong'i_fon"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Ketma-ket fikrlarni bog'lash, sanash, kirish sahnasi",
+      "nima_uchun": "Bitta harakatlanuvchi nuqta ko'zni sahnadan sahnaga olib boradi, montaj yaxlit ko'rinadi",
+      "qanday": "Oq nuqta orqasidan so'nuvchi chiziq bilan yuradi va har yangi elementni o'zi ochadi; bitta nuqta, bitta yo'l",
+      "ref": "Re51978bd"
+    },
+    {
+      "id": "Re51978bd-T3",
+      "nom": "Kapsula yoritish",
+      "toifa": "obyekt_animatsiya",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "kapsula",
+        "nur",
+        "kontur",
+        "cta"
+      ],
+      "mos": [
+        "nur",
+        "qorong'i_fon"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Kalit so'z, CTA, ro'yxat elementi",
+      "nima_uchun": "Kontur chizilishi elementni 'yoqadi' — matn kirishidan oldin kutish hosil qiladi",
+      "qanday": "Nuqta kapsula konturini ≈0.5 s da chizib chiqadi, kontur cho'g'lanadi, keyin matn chapdan ochiladi",
+      "ref": "Re51978bd"
+    },
+    {
+      "id": "Re51978bd-T4",
+      "nom": "Erigan nur ochilishi",
+      "toifa": "otish",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "nur",
+        "to'lqin",
+        "otish"
+      ],
+      "mos": [
+        "qorong'i_fon"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Sahna almashishi, fikrdan fikrga o'tish",
+      "nima_uchun": "Yorug'lik to'lqini o'tish va matn ochilishini bitta harakatga birlashtiradi",
+      "qanday": "Nur to'lqini ekrandan o'tadi, orqasidan keyingi matn yoki sahna paydo bo'ladi",
+      "ref": "Re51978bd"
+    },
+    {
+      "id": "Re51978bd-T5",
+      "nom": "Shisha kapsula plashka",
+      "toifa": "kinetik_tipografiya",
+      "ishonch": "korilgan",
+      "baho": null,
+      "teglar": [
+        "shisha",
+        "kapsula",
+        "plashka"
+      ],
+      "mos": [
+        "nur",
+        "spiker"
+      ],
+      "zid": [],
+      "foydalanish": [],
+      "qachon": "Afzallik, xususiyat, qisqa xulosa",
+      "nima_uchun": "Yarim shaffof plashka matnni fondan ajratadi, lekin fonni yopmaydi",
+      "qanday": "Yarim shaffof kapsula, ingichka yorug' hoshiya, orqasi xira (backdrop blur), belgi + qalin matn + kichik izoh",
+      "ref": "Re51978bd"
+    },
+    {
+      "id": "Re51978bd-T6",
+      "nom": "Kapsula belgisi aylanib joyiga tushishi",
+      "toifa": "obyekt_animatsiya",
+      "ishonch": "olchangan",
+      "baho": null,
+      "teglar": [
+        "kapsula",
+        "belgi",
+        "aylanish",
+        "nur",
+        "ease_out"
+      ],
+      "mos": [
+        "nur",
+        "shisha",
+        "qorong'i_fon"
+      ],
+      "zid": [],
+      "foydalanish": [
+        "xususiyat",
+        "cta"
+      ],
+      "qachon": "Xususiyat yoki xulosa plashkasi, CTA kapsulasi",
+      "nima_uchun": "Belgi kapsula ochilishi bilan bir vaqtda aylanib to'xtaydi — kapsula 'tirik' bo'ladi, ko'z belgidan matnga o'tadi",
+      "qanday": "Kapsula paydo bo'lgan zahoti belgi tez boshlanib yumshoq to'xtaydi: chapga ~108 px (720 kenglikda) siljiydi va −111° aylanadi; matn belgidan o'ngda maska bilan ochiladi",
+      "ref": "Re51978bd"
+    }
+  ]
+}
