@@ -42,7 +42,7 @@ Refrenslardagi matn, logotip va kadrlar ishlatilmaydi, faqat usul yoziladi.
 | `qoralama.py` | aerender qoralama (temp papka) + sakrash/qotish/qora/kesim tekshiruvi | v6 va sintetikda sinalgan |
 | `ovoz.py` | LUFS, jimlik, zarbalar, SFX zarbasini harakatga moslash, aralashma o'lchovi | sinalgan |
 | `harakat.py` | element kuzatuvi (x, y, masshtab, burilish), kamera harakatini ajratish, shaffoflik, xiralik → `egri.py` | sintetik + 1 refrensda sinalgan |
-| `odam.py` | yuz, bosh, ko'krak chizig'i, matn tasmasi; matn qutilarini tekshirish (yuz, ko'krak, zona, shrift, kontrast, ustma-ust) | Boshpana manbasida sinalgan (OpenCV Haar) |
+| `odam.py` | yuz, bosh, ko'krak chizig'i, matn tasmasi; matn qutilarini tekshirish (yuz, ko'krak, zona, shrift, kontrast, ustma-ust) | Boshpana manbasida sinalgan: MediaPipe (tana + yuz), modelsiz Haar |
 
 `harakat.py` va `odam.py` faqat `C:/Users/qurbo/VideoMontaj/venv-tahlil/Scripts/python` bilan ishlaydi (`ORNATISH.md`).
 

@@ -17,6 +17,9 @@ import json
 import os
 import sys
 
+os.environ.setdefault("GLOG_minloglevel", "2")       # MediaPipe/LiteRT INFO jurnali
+os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "2")
+
 try:
     import cv2
     import numpy as np
@@ -99,8 +102,14 @@ class Aniqlovchi:
                 bel = (bs[1] + bo[1]) / 2 if min(bs[2], bo[2]) > 0.3 else None
                 kenglik = abs(ys[0] - yo[0])
                 kokrak = yelka + (0.3 * (bel - yelka) if bel else 0.45 * kenglik)
+                # Bosh: tana modelining yuz nuqtalari (0-10: burun, ko'z, quloq, og'iz) + soch/iyak uchun zaxira
+                yx = [lm[i].x * W for i in range(11)]
+                yy = [lm[i].y * H for i in range(11)]
+                bw = max(max(yx) - min(yx), 0.35 * kenglik)
+                bosh = [min(yx) - 0.25 * bw, min(yy) - 0.9 * bw, 1.5 * bw, (max(yy) - min(yy)) + 1.45 * bw]
                 out.append({"yelka_y": round(yelka), "kokrak_y": round(kokrak), "x0": round(min(ys[0], yo[0]) - 0.15 * kenglik),
-                            "x1": round(max(ys[0], yo[0]) + 0.15 * kenglik), "manba": "tana nuqtalari"})
+                            "x1": round(max(ys[0], yo[0]) + 0.15 * kenglik), "manba": "tana nuqtalari",
+                            "bosh": [round(v) for v in bosh]})
             if out:
                 return out
         for f in yuzlar:  # yuzdan taxmin: odam boshi taxminan 1/7.5 bo'y; yelka iyakdan ~0.4 yuz, ko'krak ~1.2 yuz pastda
@@ -159,6 +168,10 @@ def tahlil(rasm, aniq, zona):
     tana = aniq.tana(rasm, yuz)
     tepa, past, yon = zona
     bandlar = [_bosh(f) for f in yuz]
+    for t in tana:  # yuz detektori o'tkazib yuborgan boshni tana nuqtalaridan qo'shamiz
+        b = t.pop("bosh", None)
+        if b and all(_kesishish(b, o) < 0.3 * b[2] * b[3] for o in bandlar):
+            bandlar.append(b)
     kokrak = max([t["kokrak_y"] for t in tana], default=None)
     # Matn uchun tasma: ko'krakdan pastda va xavfsiz zona ichida
     boshi = max(kokrak or tepa, tepa)
@@ -167,7 +180,7 @@ def tahlil(rasm, aniq, zona):
             "yuzlar": [{k: (round(v) if isinstance(v, float) and k != "ishonch" else v) for k, v in f.items()} for f in yuz],
             "boshlar": [[round(v) for v in b] for b in bandlar], "tana": tana,
             "matn_tasmasi": tasma,
-            "izoh": None if yuz else "Yuz topilmadi — kadrni ko'z bilan tekshir"}
+            "izoh": None if bandlar else "Yuz topilmadi — kadrni ko'z bilan tekshir"}
 
 
 def _belgi(rasm, natija, qutilar=None, muammolar=()):
