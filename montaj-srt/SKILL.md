@@ -87,7 +87,12 @@ Faqat topilgan vositalar ishlatiladi. Kerakli plagin yo'q bo'lsa, o'rnatilgan ef
 
 ## 3. Uslub miksi
 
-`style_library/` dagi hamma uslub fayllarini o'qi. U yo'q bo'lsa, `~/VideoMontaj/styles/*/STYLE.md` ni qara.
+Avval `adxamjonsv-style` skillining fayllarini o'qi: `QOIDALAR.md` (egasining doimiy talablari, ular uslubdan ustun),
+`NATIJALAR.md` (qaysi variant yoqqan) va `TEXNIK.md` (AE'da uchragan xatolar va yechimlari). Keyin uslublarni o'qi:
+`~/.claude/skills/adxamjonsv-style/uslublar/*/STYLE.md`, so'ng `~/VideoMontaj/styles/*/STYLE.md`. Bir xil nomli uslub
+bo'lsa, `adxamjonsv-style` dagisi ishlatiladi. `NATIJALAR.md` da yoqqan deb yozilgan uslubga ustunlik ber.
+
+Egasi ish davomida «o'rgan», yangi refrens yoki fikr bersa, `adxamjonsv-style` skilli bo'yicha yozib qo'y.
 
 0. Formatga mos kelmaydigan uslublarni chiqarib tashla (boshqa nisbat, yo'q video-kadr talab qiladigan).
 1. SRT kayfiyatini aniqla (energiyali, jiddiy, iliq, dramatik...) va qayerda o'zgarishini belgila.
@@ -154,8 +159,35 @@ Barcha kalitlarni qo'yib bo'lgach `easeSegment` chaqir: yangi kalit indekslarni 
 Har chaqiruv bitta mantiqiy qadam, o'z `app.beginUndoGroup()` / `app.endUndoGroup()` juftligi bilan. Yangi kompozitsiya yarat,
 mavjudini o'zgartirma. Kompozitsiya va qatlamlarga aniq nom ber (`S01_matn`, `SFX_whoosh`), keyingi chaqiruvda shu nom bilan top.
 SRT vaqtlari rejadan olinadi, `inPoint` / `outPoint` shundan hisoblansin (o'tish uchun pauzaga cho'ziladi).
+Ichma-ich ternary'ni qavsga ol: `a ? x : (b ? y : z)`, ExtendScript qavssizini noto'g'ri hisoblaydi.
+Kompozitsiyaning `bgColor` foni renderga tushmaydi: har doim alohida `FON` qatlamini qo'sh.
 Shape guruhiga yangi element qo'shilsa, oldin olingan havolalar eskiradi: ularni nomi bo'yicha qayta ol.
 Shape gradient ranglarini skript o'rnata olmaydi: `ADBE Ramp` effektini ishlat.
+
+Matn faqat `setText` bilan qo'yiladi: yangi matn qatlami AE panelidagi oxirgi shrift va CAPS sozlamasini oladi.
+`maxWidth` = (kompozitsiya kengligi − 2 × chet) / kameraning eng katta yaqinlashtirishi. Masalan 1080 da, kamera 1.25× yaqinlashsa: 960 / 1.25.
+
+```jsx
+// font: PostScript nomi. Matn maxWidth'dan keng bo'lsa, o'lchami kichraytiriladi
+function setText(layer, text, font, size, rgb, maxWidth) {
+    var p = layer.property("ADBE Text Properties").property("ADBE Text Document"), d = p.value, w;
+    d.resetCharStyle();
+    d.text = text;
+    d.font = font;
+    d.fontSize = size;
+    d.applyFill = true;
+    d.fillColor = rgb;
+    d.applyStroke = false;
+    d.justification = ParagraphJustification.CENTER_JUSTIFY;
+    p.setValue(d);
+    w = layer.sourceRectAtTime(layer.inPoint, false).width;
+    if (w > maxWidth) {
+        d = p.value;
+        d.fontSize = Math.floor(size * maxWidth / w);
+        p.setValue(d);
+    }
+}
+```
 
 ### Blender (`execute_blender_code`)
 
@@ -194,7 +226,7 @@ EEVEE nomi versiyaga bog'liq (`BLENDER_EEVEE` yoki `BLENDER_EEVEE_NEXT`): mavjud
 
 Har qadamdan keyin natijani o'qib tekshir, keyin davom et:
 
-1. **AE:** yangi kompozitsiya (o'lcham, FPS, davomiylik rejadan).
+1. **AE:** yangi kompozitsiya (o'lcham, FPS, davomiylik rejadan) va `FON` qatlami.
 2. **Blender** (3D sahna bo'lsa): yangi sahna, obyektlar, material, yorug'lik, kamera harakati, egri chiziqlar. 3–5 kadrni kichik
    o'lchamda render qilib ko'r, keyin rejadagi papkaga shaffof (`film_transparent`) PNG ketma-ketlik chiqar:
    `sahna<N>/sahna<N>_####.png`. Timeout bo'lmasligi uchun kadrlarni bo'lib-bo'lib render qil.
