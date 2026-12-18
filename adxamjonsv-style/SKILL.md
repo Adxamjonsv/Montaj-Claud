@@ -33,15 +33,34 @@ Bitta fikr bitta joyga yoziladi. Yangisi eskisiga zid bo'lsa, eskisi o'chiriladi
 Egasining aniq aytmagan narsasi qoida qilib yozilmaydi: taxmin `NATIJALAR.md` da «kuzatuv» deb belgilanadi.
 Refrenslardagi matn, logotip va kadrlar ishlatilmaydi, faqat usul yoziladi.
 
+## Tahlil vositalari (`vositalar/`, faqat Python stdlib + FFmpeg)
+
+| Vosita | Vazifa | Holat |
+|---|---|---|
+| `kadr.py` | zich kadrlar (ms yozuvli varaq), umumiy varaq | sinalgan |
+| `egri.py` | o'lchangan qiymatlardan easing, AE influence, overshoot, bounce, kalitlar | sintetik ma'lumotda sinalgan |
+| `qoralama.py` | aerender qoralama (temp papka) + sakrash/qotish/qora/kesim tekshiruvi | v6 va sintetikda sinalgan |
+| `ovoz.py` | LUFS, jimlik, zarbalar, SFX zarbasini harakatga moslash, aralashma o'lchovi | sinalgan |
+| `harakat.py` | element kuzatuvi (x, y, masshtab, burilish), kamera harakatini ajratish, shaffoflik, xiralik → `egri.py` | sintetik + 1 refrensda sinalgan |
+| `odam.py` | yuz, bosh, ko'krak chizig'i, matn tasmasi; matn qutilarini tekshirish (yuz, ko'krak, zona, shrift, kontrast, ustma-ust) | Boshpana manbasida sinalgan (OpenCV Haar) |
+
+`harakat.py` va `odam.py` faqat `C:/Users/qurbo/VideoMontaj/venv-tahlil/Scripts/python` bilan ishlaydi (`ORNATISH.md`).
+
+Ish tartiblari: `ish/refrens.md`, `ish/qoralama-qc.md`, `ish/joylashuv.md`, `ish/aep-oqish.md`. Ovoz vositalari to'lqinni o'lchaydi, eshitmaydi.
+
+## Fikrni yozish
+- «Yoqdi» → `AFZALLIKLAR.md` «Yoqdi»: usul aniq parametrlari bilan.
+- «Yoqmadi» → `AFZALLIKLAR.md` «Yoqmadi»: muammo, sabab, tuzatish.
+- «Shuni eslab qol» → doimiy bo'lsa `QOIDALAR.md`/`AFZALLIKLAR.md`, bitta loyihaga xos bo'lsa `loyihalar/<loyiha>.md`.
+- «Boshqacha qil» → avval nima yoqmaganini tahlil qil (NATIJALAR, AFZALLIKLAR), keyin yangi g'oya.
+Bitta loyihadagi qaror doimiy qoidaga aylantirilmaydi.
+
 ## Saqlash tartibi
 
 Skill papkasi `~/.claude/skills` — git repozitoriya (`Adxamjonsv/Montaj-Claud`). Unda faqat `montaj-srt` va
-`adxamjonsv-style` kuzatiladi (`.gitignore`), boshqa skillar GitHub'ga ketmaydi.
+`adxamjonsv-style` kuzatiladi (`.gitignore`).
 
 1. Avval fayllarga yoz: keyingi ish darrov yangi bilimni o'qiydi.
-2. `git -C ~/.claude/skills status` bilan faqat shu ikki skill o'zgarganini tekshir.
-3. Commit qil: sarlavha nima o'rganilganini aytadi (`adxamjonsv-style: qogoz-doska uslubi qo'shildi`).
-4. `git push`. Egasi «o'rgan» yoki «saqla» deganda push alohida so'ralmaydi; boshqa holatda oxirida so'ra.
-5. Push o'tmasa (internet, ruxsat), yozilganlar kompyuterda qoladi: egasiga ayt va keyingi safar qayta push qil.
-
-Oxirida egasiga bir-ikki qatorda ayt: nimani o'rganding, qaysi faylga yozding, GitHub'ga tushdimi.
+2. `git -C ~/.claude/skills status` va `diff` bilan o'zgarishni ko'r.
+3. Commit va push faqat egasi aniq ruxsat berganda (2026-12-19 qoidasi). Ruxsat bo'lmasa, oxirida so'ra.
+4. Push o'tmasa, egasiga ayt.

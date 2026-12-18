@@ -3,3 +3,7 @@
 !/.gitignore
 !/montaj-srt/
 !/adxamjonsv-style/
+
+# Python kesh
+__pycache__/
+*.pyc
